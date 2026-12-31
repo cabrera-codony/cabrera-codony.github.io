@@ -77,3 +77,7 @@ main section.band:not(.kwb):not(.topic)>.in{border-top:3px solid var(--ink);padd
 @media(max-width:900px){.pg{display:block}.ph{padding-bottom:20px}.meta{margin-bottom:28px}.paper .get{flex-direction:row;flex-wrap:wrap}.pk{margin-top:36px}}
 @media(max-width:760px){.yg{display:block;padding:12px 0 6px}.y{padding-top:0;font-size:14px}.pl h3{font-size:16.5px}
 .kwb .kw{gap:6px}.kwb .kw a{min-height:34px;padding:0 11px;font-size:13.5px}}
+
+/* detailed summary */
+.pb h3{font-size:17px;font-weight:600;margin:26px 0 8px}.pb h3+p,.pb h3+ul{margin-top:0}
+.pb p+p{margin-top:10px}

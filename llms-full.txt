@@ -68,6 +68,37 @@ Results and conclusions:
 - Removal of the siloxanes D4 and D5 stayed at about 13% and 28%, whatever the residence time or the electron acceptor. This points to gas–liquid mass transfer, not biological capacity, as the limit.
 - The filter suits a first purification stage, followed by adsorption as a polishing step.
 
+Detailed summary:
+
+Why this study
+Siloxanes in biogas form abrasive silica deposits when the gas is burned, so they have to be removed before the biogas is used for energy. Activated carbon does this well, but it is exhausted quickly, partly because other volatile organic compounds (VOCs) in the biogas compete for the same adsorption sites. A biotrickling filter, in which a biofilm growing on a packed bed degrades the contaminants, is a low-energy alternative. With siloxanes it faces two obstacles: they barely dissolve in water, and their silicon bonds resist microbial attack. Most earlier work also used air, which is not an option for biogas because oxygen would lead to methane oxidation.
+This study asks which of the two obstacles, transfer from the gas to the biofilm or the biology itself, limits siloxane removal when the filter runs without oxygen or with only 1% of it.
+
+What was done
+- The bacterium Methylibium sp. had been isolated by the group from a filter fed with the siloxane D4, and was known to grow with D4 as its only carbon source.
+- In batch tests it was grown for 60 days on D4 alone or on a mixture of five compounds (D4, D5, hexane, toluene and limonene), with 21% or 1% oxygen and at three nitrate concentrations.
+- A laboratory filter packed with lava rock (bed volume 1.08 L) was inoculated with this isolate alone and fed for 265 days with a gas stream carrying the five compounds at concentrations typical of digester biogas (toluene 24, limonene 220, hexane 375, D4 54 and D5 102 mg/m³).
+- The gas residence time was reduced in three stages, from 15.5 to 7.7 and 4.4 minutes, by shortening the bed at constant gas flow. Within the stages, the supply of electron acceptor was changed: nitrate was raised from 1 to 2.5 g/L, and later 1% oxygen was added to the gas.
+
+What was found
+- In batch, the isolate grew under every condition, although slowly (doubling times of 17 to 35 days). It grew faster on the mixture than on D4 alone (0.036 against 0.023 per day) and fastest on the mixture with 1% oxygen (0.041 per day). The nitrate concentration made no difference.
+- In the filter, toluene (above 97%) and limonene (86 to 98%) were removed throughout the 265 days, from the first day of each stage and under all conditions.
+- Hexane removal followed the supply of electron acceptor. It was 17% in the first stage and 40% at 7.7 minutes with the lower nitrate level, and it rose to 98.5% when nitrate was raised. At 4.4 minutes it fell to 35% and returned to nearly 100% when 1% oxygen was added. A balance of the nitrate demand confirmed that, at the lower level, hexane removal was limited by nitrate.
+- Siloxane removal hardly moved: on average 13% for D4 (range 9 to 18%) and 28% for D5 (19 to 30%) across all stages. The same changes in nitrate and oxygen that took hexane from about 40% to nearly 100% left D4 removal unchanged and D5 removal without a significant change. The amount removed per unit of bed volume rose in proportion to the load, so the biofilm took a roughly constant fraction of what came in.
+- D5 was removed more than D4, although it is the less soluble of the two. Its stronger sorption to the biofilm may contribute, but the reason remains unresolved.
+- Dimethylsilanediol was detected in the recirculating liquid, which shows that siloxane rings were being opened by hydrolysis. Whether the silicon–carbon bonds were then broken cannot be established from these data.
+- Between 12 and 23% of the carbon removed was recovered as CO₂ in the outlet gas. This is a lower bound, because the carbon taken up by the biomass and the CO₂ dissolved as bicarbonate were not measured.
+- A filter inoculated with digester sludge and fed with D4 alone removed 14% of the D4, within the same range. The selected strain therefore did no better than a mixed community, as expected when transfer is the limit.
+
+What it means
+Siloxane removal in this kind of filter is limited by the transfer of the siloxanes from the gas to the biofilm, not by the capacity of the microorganisms. Supplying more electron acceptor or a better strain will not raise it; measures that bring the siloxanes to the biofilm, such as activated carbon in the packing or a second liquid phase, are the ones to pursue. Removals of about 13% for D4 and 28% for D5 look like the practical ceiling for a simple filter under conditions compatible with biogas.
+Because siloxane removal did not fall when the residence time was shortened to 4.4 minutes, the filter can be compact. Its best use is as a first stage that removes the VOCs almost completely and part of the siloxanes, followed by activated carbon as a polishing step. The lower siloxane load alone extends the time to breakthrough of the carbon by a factor of 1.15 for D4 and 1.38 for D5, and the carbon no longer has to deal with competing VOCs. In earlier work by the group, a biotrickling filter placed before the adsorber roughly doubled the volume of biogas treated per litre of carbon and halved the operating cost of adsorption.
+
+Limits of the study
+- The filter ran under non-sterile conditions and its microbial community was not analysed at the end. The results describe a filter started with Methylibium sp., and do not show that it remained the main degrader.
+- The residence time was shortened by removing packing, so its effect cannot be separated from that of the load and of the age of the biofilm.
+- The transfer coefficient and the dissolved siloxane concentration were not measured. The conclusion rests on the contrast between the response of hexane and that of the siloxanes to the same changes.
+
 ---
 
 ## Modelling the simultaneous adsorption of two competing species
@@ -586,6 +617,7 @@ Authors: Alba Cabrera-Codony, Begoña Ruiz, R.R. Gil, Lucia Alexandra Popartan, 
 Reference: Environmental Technology & Innovation 21, 101229 (2021)
 DOI: https://doi.org/10.1016/j.eti.2020.101229
 Page: https://cabrera-codony.github.io/papers/cabrera-codony-2021-biocollagenic-waste-efficient-biogas.html
+PDF: https://cabrera-codony.github.io/pdf/cabrera-codony-2021-biocollagenic-waste-efficient-biogas.pdf
 Open copy: http://hdl.handle.net/10261/260441
 Research line: Gas treatment and CO₂ capture
 Keywords: Biochar and waste-derived adsorbents; Activated carbon; VOCs and siloxanes
