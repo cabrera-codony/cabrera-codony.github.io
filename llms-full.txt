@@ -618,7 +618,7 @@ Reference: Environmental Technology & Innovation 21, 101229 (2021)
 DOI: https://doi.org/10.1016/j.eti.2020.101229
 Page: https://cabrera-codony.github.io/papers/cabrera-codony-2021-biocollagenic-waste-efficient-biogas.html
 PDF: https://cabrera-codony.github.io/pdf/cabrera-codony-2021-biocollagenic-waste-efficient-biogas.pdf
-Open copy: http://hdl.handle.net/10261/260441
+Open copy: https://zenodo.org/records/25841661
 Research line: Gas treatment and CO₂ capture
 Keywords: Biochar and waste-derived adsorbents; Activated carbon; VOCs and siloxanes
 
