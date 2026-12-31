@@ -301,6 +301,7 @@ Authors: Marc Calvo-Schwarzwalder, Timothy G. Myers, Alba Cabrera-Codony, Abel V
 Reference: International Journal of Heat and Mass Transfer 245, 127004 (2025)
 DOI: https://doi.org/10.1016/j.ijheatmasstransfer.2025.127004
 Page: https://cabrera-codony.github.io/papers/calvo-schwarzwalder-2025-analytical-model-column-adsorption.html
+PDF: https://cabrera-codony.github.io/pdf/calvo-schwarzwalder-2025-analytical-model-column-adsorption.pdf
 Research line: Process modelling
 Keywords: Adsorption column models; Competitive adsorption; VOCs and siloxanes
 
@@ -311,7 +312,8 @@ Abstract: We develop a mathematical model to describe an adsorption process wher
 Results and conclusions:
 - Where one contaminant is adsorbed more strongly, the column splits into two regions: one where competition dominates, and one ahead of it where only the weaker contaminant remains.
 - Travelling-wave solutions in both regions give an analytical expression for the breakthrough curves, confirmed by a numerical solution.
-- The model matched data for siloxanes, toluene and n-decane on activated carbon with R² above 0.98.
+- With only three fitted parameters, the model matched breakthrough data for three binary mixtures on activated carbon (D5 with D4, D4 with L2, and n-decane with toluene), with R² above 0.98.
+- The model assumes negligible desorption, irreversible replacement of the weaker contaminant and only two contaminants.
 
 ---
 
@@ -321,6 +323,7 @@ Authors: Joan Canals, Alba Cabrera-Codony, Oriol Carbó, Andrea Turolla, Sara Ga
 Reference: Journal of Environmental Chemical Engineering 13(3), 116165 (2025)
 DOI: https://doi.org/10.1016/j.jece.2025.116165
 Page: https://cabrera-codony.github.io/papers/canals-2025-fostering-performance-stability-high.html
+PDF: https://cabrera-codony.github.io/pdf/canals-2025-fostering-performance-stability-high.pdf
 Research line: Wastewater treatment and resource recovery
 Keywords: Carbon redirection (HRAS)
 
@@ -364,15 +367,17 @@ Authors: Begoña Ruiz, Alba Cabrera-Codony, R.P. Girón, Alba Anfruns, Maria J. 
 Reference: Sustainable Chemistry and Pharmacy 44, 101943 (2025)
 DOI: https://doi.org/10.1016/j.scp.2025.101943
 Page: https://cabrera-codony.github.io/papers/ruiz-2025-fly-ashes-lignocellulose-waste.html
+PDF: https://cabrera-codony.github.io/pdf/ruiz-2025-fly-ashes-lignocellulose-waste.pdf
 Research line: Gas treatment and CO₂ capture
 Keywords: Biochar and waste-derived adsorbents; Activated carbon; VOCs and siloxanes
 
-Summary: Fly ash from the combustion of eucalyptus bark was turned into activated carbons by activation with KOH or NaOH. The best materials adsorbed toluene from gas streams about as well as commercial carbons.
+Summary: Fly ash from burning eucalyptus bark at a pulp mill was sieved to recover its unburned carbon, which was turned into activated carbons with KOH or NaOH. The best one adsorbed 539 mg/g of toluene from air, more than the three commercial carbons tested.
 
 Results and conclusions:
-- Activated carbons were made from the carbon-rich fraction of fly ash from eucalyptus bark combustion, by activation with KOH or NaOH.
-- Activation has to be balanced: excessive activation lowers the carbon content and raises the ash content.
-- The materials reached high surface areas and adsorbed toluene from gas streams, with a performance comparable to that of some commercial activated carbons.
+- The raw fly ash from the combustion of Eucalyptus globulus bark contained only 3.9% carbon. Dry sieving above 500 μm concentrated the unburned carbon to 59.7%, which made this fraction a suitable precursor.
+- Activation with KOH or NaOH gave mainly microporous carbons with 76 to 87% carbon, 4 to 16% ash and BET surface areas from 930 to 2035 m²/g. Activation has to be balanced: more activating agent and a higher nitrogen flow lowered the carbon content and raised the ash content.
+- In dynamic tests with 100 ppm of toluene in air, the carbons adsorbed 233 to 539 mg/g. Those activated with KOH generally performed better than those activated with NaOH, and three commercial carbons tested in the same way adsorbed 185 to 394 mg/g.
+- Toluene uptake correlated better with the total micropore volume (R² = 0.73) than with the BET surface area (R² = 0.63). The oxygen content of the carbons was not related to their performance.
 
 ---
 
