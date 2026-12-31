@@ -1,0 +1,1 @@
+{const b=document.getElementById('up'),f=()=>{b.hidden=scrollY<500};addEventListener('scroll',f,{passive:true});f();b.addEventListener('click',()=>scrollTo({top:0,behavior:'smooth'}));}

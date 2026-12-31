@@ -1,0 +1,1 @@
+{document.querySelectorAll('[data-back]').forEach(a=>a.addEventListener('click',e=>{try{if(document.referrer&&new URL(document.referrer).origin===location.origin&&history.length>1){e.preventDefault();history.back()}}catch(_){}}));}

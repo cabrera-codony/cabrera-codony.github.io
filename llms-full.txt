@@ -1,0 +1,845 @@
+# Alba Cabrera-Codony: research papers
+
+Alba Cabrera-Codony is a researcher at LEQUIA, Institute of the Environment, University of Girona (Catalonia, Spain). Her research covers adsorption, drinking water and water reuse, gas treatment and CO2 capture, process modelling, and wastewater treatment and resource recovery.
+
+ORCID: https://orcid.org/0000-0002-4057-8697
+Website: https://cabrera-codony.github.io/
+
+---
+
+## The primary clarifier as a selective reactor: A critical review of modelling and carbon redirection
+
+Authors: Joan Canals, Hèctor Monclús, Javier Climent, Sergio Chiva, Maria J. Martín, Alba Cabrera-Codony
+Reference: Journal of Water Process Engineering 95, 111386 (2027)
+DOI: https://doi.org/10.1016/j.jwpe.2026.111386
+Page: https://cabrera-codony.github.io/papers/canals-2027-primary-clarifier-selective-reactor.html
+PDF: https://cabrera-codony.github.io/pdf/canals-2027-primary-clarifier-selective-reactor.pdf
+Research line: Wastewater treatment and resource recovery; Process modelling
+Keywords: Carbon redirection (HRAS); Reviews
+
+Summary: Current design tools predict neither the methane potential of primary sludge nor the carbon left for nitrogen removal. The review identifies the type of model that could, and the measurements still missing.
+
+Abstract: Primary sludge is the largest recoverable energy stream in a water resource recovery facility, yet the primary clarifier (PC) is designed with empirical rules that cannot predict what it captures: no design tool predicts sludge biochemical methane potential (BMP) or effluent carbon-to-nitrogen ratio (C/N). This review couples the particle settling velocity distribution (PSVD) with COD fractionation into inorganic suspended solids (ISS), biodegradable (BPO) and unbiodegradable particulate organics (UPO) to ask whether the PC is selective. In the only reconciled data set resolving these fractions, ISS and UPO are preferentially captured (80% and 83%) while BPO largely escapes (47% removal); other plants point the other way and direct measurements are inconclusive. If the hypothesis holds, it helps explain the fall in C/N across the PC and makes sludge BMP an outcome of influent composition and design rather than a fixed property. A critical evaluation of the modelling hierarchy, from empirical correlations to CFD, shows that only PSVD-based phenomenological models are structured to predict sludge BMP and effluent C/N together while remaining feasible for plant-wide integration, but the settling behaviour they assign to each fraction has been fitted, not measured, and none has been tested against measured sludge composition. Three research gaps follow: real-time PSVD estimation, direct measurement of the PSVD–fractionation mapping across catchments, and sludge-blanket fermentation kinetics. The framework is set against energy self-sufficiency targets, digitalisation, the A-stage carbon-redirection alternatives and the downstream shift to mainstream PN/A, which removes the C/N constraint that the A-stage choice would otherwise impose.
+
+Results and conclusions:
+- In the only data set that resolves the fractions, inorganic and unbiodegradable solids were captured at 80% and 83%, while biodegradable organics largely escaped (47% removal). Data from other plants point the other way, so the selectivity of the clarifier remains a hypothesis.
+- Retention time and overflow rate treat the solids as homogeneous: clarifiers at the same overflow rate differ by about 30 percentage points in solids removal.
+- Only models based on the settling velocity distribution, coupled with COD fractionation, could predict sludge methane potential and effluent C/N together. None has yet been tested against measured sludge composition.
+- Three gaps remain: real-time estimation of the settling velocity distribution, direct measurement of how it maps onto the COD fractions, and fermentation kinetics in the sludge blanket.
+
+---
+
+## Selective retention of humic-like natural organic matter and bacterial biomass by graphene oxide-polysulfone hollow-fibre membranes
+
+Authors: Nelson Mecías-Herrera, Alba Cabrera-Codony, Gemma Moncusí-Prieto, Manuela Melucci, Davide Paci, Letizia Bocchi, Sebastià Puig, Hèctor Monclús
+Reference: Journal of Water Process Engineering 94, 111291 (2026)
+DOI: https://doi.org/10.1016/j.jwpe.2026.111291
+Page: https://cabrera-codony.github.io/papers/mecias-herrera-2026-selective-retention-humic-like.html
+PDF: https://cabrera-codony.github.io/pdf/mecias-herrera-2026-selective-retention-humic-like.pdf
+Research line: Drinking water and water reuse
+Keywords: Membranes; Natural organic matter and DBPs
+
+Summary: In laboratory filtration, modules containing graphene oxide retained 74% of the terrestrial humic-like matter, against 50% for polysulfone alone. The modules also differed in geometry, so the role of graphene oxide still has to be isolated.
+
+Abstract: Graphene oxide (GO)-functionalised polysulfone (PSU-GO) membranes adsorb organic micropollutants, and in batch studies GO preferentially retains aromatic natural organic matter (NOM). Whether this selectivity persists during continuous filtration through hollow-fibre modules with periodic backwashing, and under biologically active conditions, had not been tested. Commercial PSU (Medisulfone®) and prototype PSU-GO (Graphisulfone®) modules were operated under abiotic and biotic conditions using Suwannee River NOM and Pseudomonas alloputida, and fluorescence-associated fractions were resolved by excitation-emission matrix fluorescence with parallel factor analysis. Under abiotic conditions, PSU-GO retained both humic-like components more than PSU in all four independent runs. Terrestrial humic-like removal increased from 50.0 ± 4.0% to 73.5 ± 5.8% and microbial humic removal from 6.4 ± 9.3% to 71.7 ± 18.3% (paired t-tests, p = 0.016 and 0.001). Two protein-like components of uncertain feed provenance were excluded from the mechanistic interpretation. Molecular weight cut-offs were similar (14.25 and 13.87 kDa) and PSU-GO had the larger mean flow pore diameter, so the enhancement is not readily explained by size exclusion alone. However, module geometry and operating conditions differed, so a GO-specific causal effect cannot be isolated. Under biotic conditions (two independent runs per membrane, reported as trends), PSU-GO retained 1.13 times more apparent NOM than PSU and showed a lower total permeability decline (60.3% vs 73.3%). The residual biomass fraction, estimated by difference, was larger for PSU-GO (92% vs 65%). Validation with real effluent organic matter and direct disinfection by-product formation potential tests are still required.
+
+Results and conclusions:
+- Without bacteria, the graphene oxide modules retained more humic-like matter than plain polysulfone in all four runs: 73.5% against 50.0% for the terrestrial component, and 71.7% against 6.4% for the microbial one.
+- The two membranes had similar molecular weight cut-offs, so size exclusion alone does not readily explain the difference. Module geometry and operating conditions also differed, so the effect cannot yet be attributed to graphene oxide itself.
+- With bacteria, the graphene oxide modules lost less permeability (60.3% against 73.3%). Tests with real effluent and with by-product formation are still needed.
+
+---
+
+## Long-term VOC and siloxane removal in an anoxic biotrickling filter inoculated with Methylibium sp.
+
+Authors: Eric Santos-Clotas, Ellana Boada, Hèctor Monclús, Frederic Gich, Lluís Bañeras, Maria J. Martín, Alba Cabrera-Codony
+Reference: Journal of Chemical Technology & Biotechnology, published online (2026)
+DOI: https://doi.org/10.1002/jctb.70301
+Page: https://cabrera-codony.github.io/papers/santos-clotas-2026-long-term-voc-siloxane.html
+Research line: Gas treatment and CO₂ capture
+Keywords: Biotechnologies; VOCs and siloxanes
+
+Summary: Over 265 days, the filter removed more than 97% of the toluene and at least 86% of the limonene, but only part of the siloxanes. The results support using it as a first stage, followed by adsorption.
+
+Abstract: Background: Volatile methyl siloxanes in biogas hinder energy recovery due to abrasive silica deposits formed during combustion. Biological removal in biotrickling filters (BTFs) is constrained by low gas–liquid mass transfer, yet few studies separate transport from biological limitations in anoxic conditions. This study evaluates the long-term performance of a BTF inoculated with Methylibium sp. for the removal of D4, D5, hexane, toluene and limonene under anoxic and microaerobic conditions over 265 days. Results: Batch assays showed that co-substrate availability was the primary factor enhancing Methylibium growth (P = 0.002), strongest under microaerobic conditions (interaction P = 0.005), while nitrate had no effect (P ≥ 0.75). In the BTF, toluene (RE > 97%) and limonene (RE 86%–98%) were consistently removed throughout operation. Hexane removal responded strongly to electron acceptor supply (RE 17–100%). In contrast, D4 and D5 RE were largely invariable (13.1 ± 0.7% and 27.6 ± 1.1%; ranges 8.8%–17.9% and 18.9%–30.3%) regardless of EBRT (4.4–15.5 min) or electron acceptor regime, with elimination capacities increasing proportionally with loading, a behavior characteristic of gas–liquid mass transfer limitation. The higher RE of D5 than D4, opposite to the ranking predicted from air–water partitioning, indicates that other factors also contribute. Conclusion: The BTF achieved near-complete VOC removal and partial siloxane abatement under biogas-compatible conditions. Siloxane removal, relatively stable and largely independent of EBRT and electron acceptor, is constrained primarily by mass transfer rather than by biological capacity. These results support using the BTF as a first purification stage coupled with a downstream adsorption polishing step.
+
+Results and conclusions:
+- Toluene (above 97%) and limonene (86 to 98%) were removed throughout the 265 days. Hexane removal ranged from 17 to 100%, depending on the supply of electron acceptor.
+- Removal of the siloxanes D4 and D5 stayed at about 13% and 28%, whatever the residence time or the electron acceptor. This points to gas–liquid mass transfer, not biological capacity, as the limit.
+- The filter suits a first purification stage, followed by adsorption as a polishing step.
+
+---
+
+## Modelling the simultaneous adsorption of two competing species
+
+Authors: Timothy G. Myers, Udayraj Thorat, Marc Calvo-Schwarzwalder, Abel Valverde, Alba Cabrera-Codony, Francesc Font, S. Sahu, B.R. Wetton
+Reference: International Communications in Heat and Mass Transfer 180, 112501 (2026)
+DOI: https://doi.org/10.1016/j.icheatmasstransfer.2026.112501
+Page: https://cabrera-codony.github.io/papers/myers-2026-modelling-simultaneous-adsorption-two.html
+PDF: https://cabrera-codony.github.io/pdf/myers-2026-modelling-simultaneous-adsorption-two.pdf
+Research line: Process modelling
+Keywords: Adsorption column models; Competitive adsorption
+
+Summary: When two compounds compete, the more strongly adsorbed one displaces the other. The model describes this with simple formulas and needs only one fitted parameter beyond the single-compound data.
+
+Abstract: In this paper, we develop a mathematically consistent analytical framework to describe the simultaneous adsorption of two competing species in a packed column, accounting for adsorption, desorption and competitive replacement. Starting from previous work on the capture of a single species, we extend the analysis to a two-component system in which a stronger adsorbate can displace a weaker one while both compete for adsorption sites. The model yields simple closed-form expressions for the breakthrough curves in two distinct regions: a downstream region governed by single-species behaviour and an upstream competition region controlled by a replacement mechanism. For the specific class of systems studied — one-way competitive displacement with Langmuir kinetics on a single site type — the two-component model requires only a single additional fitting parameter beyond the single-component data. The analytical solutions are validated against numerical simulations of the full governing equations. Further validation against experimental data for several adsorbate–adsorbent systems demonstrates that the model captures key phenomena such as roll-up and breakthrough with high accuracy. The mathematical model provides a simple tool for interpreting experimental data and so predicting column performance and guiding the design of adsorption systems under realistic two component conditions.
+
+Results and conclusions:
+- The breakthrough curves have simple closed-form expressions in two regions: one where a single compound is adsorbed, and one where the stronger compound replaces the weaker.
+- For one-way displacement with Langmuir kinetics, the two-compound model needs only one fitted parameter beyond the single-compound data.
+- The formulas agree with numerical simulations and with experimental data for several systems, including the roll-up of the weaker compound.
+
+---
+
+## The Mathematics in Industry Study Group as a learning environment: A multi-stakeholder evaluation of the 2025–2026 editions
+
+Authors: Alba Cabrera-Codony, Neville Fowkes, Graeme Hocking, Erick Mubai, Lombuso Precious Shabalala, Timothy G. Myers
+Reference: Education for Chemical Engineers 57, 100527 (2026)
+DOI: https://doi.org/10.1016/j.ece.2026.100527
+Page: https://cabrera-codony.github.io/papers/cabrera-codony-2026-mathematics-industry-study-group.html
+PDF: https://cabrera-codony.github.io/pdf/cabrera-codony-2026-mathematics-industry-study-group.pdf
+Research line: Process modelling
+Keywords: Teaching
+
+Summary: Surveys of students, mentors and industry partners across two editions showed that participants mainly learned how to approach open problems: stating assumptions, tolerating ambiguity and communicating across disciplines.
+
+Abstract: Mathematics in Industry Study Groups have operated worldwide for more than five decades, yet their educational impact has rarely been evaluated systematically. This study evaluates the stakeholders’ perceptions of Mathematics in Industry Study Group - South Africa (MISG-SA) as a research-based learning intervention through parallel surveys of postgraduate students and early-career researchers (n = 40), academic mentors (n = 11), and industry representatives (n = 6) across two editions (2025 - 2026). Industrial problems addressed at MISG-SA span areas directly relevant to engineering, including process optimisation, fluid mechanics, environmental management, and energy systems. All groups rated the experience positively, but the most consistent learning outcomes concerned how students approach problems, including formulating assumptions, tolerating ambiguity, and communicating across disciplines, rather than acquiring specific technical skills. Guidance quality and psychological safety showed the strongest student-level association (r = 0.80), highlighting the role of facilitative mentoring. Industry respondents identified a model-first tendency in student teams, while mentors identified senior availability as the main area for improvement. The multi-stakeholder design yields five evidence-informed recommendations for strengthening intensive, industry-linked learning formats.
+
+Results and conclusions:
+- Students, mentors and industry partners all rated the study group positively.
+- The most consistent learning outcomes concerned how students approach problems: formulating assumptions, tolerating ambiguity and communicating across disciplines, more than specific technical skills.
+- Guidance quality and psychological safety were strongly associated (r = 0.80). Industry partners noted a tendency to start from the model, and mentors asked for more availability of senior participants.
+- The paper gives five recommendations, among them a protocol for preparing problems and data before the event, more senior mentors per team, and a follow-up of the projects after the event.
+
+---
+
+## Digitalisation of ozone pre-oxidation control through a fuzzy inference system: Development and open-loop validation in a full-scale drinking water treatment plant
+
+Authors: Laura Ferràndez-Galceran, Pere Agustí, Marina Carrasco, Alba Cabrera-Codony, Hèctor Monclús
+Reference: Journal of Water Process Engineering 92, 110721 (2026)
+DOI: https://doi.org/10.1016/j.jwpe.2026.110721
+Page: https://cabrera-codony.github.io/papers/ferrandez-galceran-2026-digitalisation-ozone-pre-oxidation.html
+PDF: https://cabrera-codony.github.io/pdf/ferrandez-galceran-2026-digitalisation-ozone-pre-oxidation.pdf
+Research line: Drinking water and water reuse; Process modelling
+Keywords: Digitalisation and decision support; Advanced oxidation (AOP); Natural organic matter and DBPs
+
+Summary: A system that recommends the ozone dose ran for about seventeen months in a full-scale drinking water plant. Operators followed it on 74% of days, and the disagreements, mostly in warm water, showed where its rules differed from plant practice.
+
+Abstract: Drinking Water Treatment Plants (DWTPs) increasingly face operational challenges associated with the temporal variability of surface-water quality, particularly in Mediterranean regions affected by seasonal and climatic fluctuations. In ozone-based pre-oxidation systems, dosage adjustment is commonly performed through manual operator supervision, often relying on empirical criteria and limited online monitoring, which may lead to unstable operation and inconsistent control of dissolved organic matter oxidation. This study reports the development and full-scale deployment of a fuzzy inference system for ozone dosage decision-support, using online absorbance at 254 nm and water temperature as inputs and encoding operator expertise as interpretable rules. The system was integrated into the plant SCADA and operated in advisory mode for approximately seventeen months, displaying recommendations without actuating equipment, with A254 reduction across the ozonation stage reviewed periodically as a supervisory performance indicator. Operators followed the recommended dose on 74% of operating days, but not uniformly: agreement reached 90% in cold water and fell to 35% above 17 °C in both of the summers the record spans. The departures are confined to the thermal term of the rule base, which was the only input introduced on mechanistic grounds rather than from historical practice. Over the assisted period, A254 reduction met the 25% supervisory target on 62% of reviewed days, coagulant dosage was approximately 8% lower, and trihalomethane concentrations remained below the historical baseline; since no equipment was actuated and the two periods differ in calendar time and instrumentation, these are reported as associations rather than effects. Advisory operation therefore served as a diagnostic of the encoded knowledge, localising a disagreement with operational practice that closed-loop control would have left invisible.
+
+Results and conclusions:
+- The system ran in advisory mode for about seventeen months. Operators followed the recommended ozone dose on 74% of days: 90% in cold water, but only 35% above 17 °C.
+- The disagreements were confined to the temperature rule, the only one introduced on mechanistic grounds and not from historical practice.
+- During the assisted period, the 25% target for A254 reduction was met on 62% of reviewed days, the coagulant dose was about 8% lower and trihalomethanes stayed below the historical baseline. These are associations, not demonstrated effects.
+- Because each rule can be identified separately, operators can disagree with a single term, and that record is a diagnostic of the model. An analysis of this kind should come before any move to automatic control.
+
+---
+
+## Combining equilibrium and dynamical models to describe two-component adsorption in a fixed bed
+
+Authors: Abel Valverde, Timothy G. Myers, Alba Cabrera-Codony, Harvey M. Thompson, Gemma Moncusí-Prieto, Marc Calvo-Schwarzwalder
+Reference: Journal of Hazardous Materials 514, 142572 (2026)
+DOI: https://doi.org/10.1016/j.jhazmat.2026.142572
+Page: https://cabrera-codony.github.io/papers/valverde-2026-combining-equilibrium-dynamical-models.html
+PDF: https://cabrera-codony.github.io/pdf/valverde-2026-combining-equilibrium-dynamical-models.pdf
+Research line: Process modelling
+Keywords: Adsorption column models; Competitive adsorption
+
+Summary: Predicts the breakthrough of two competing contaminants mainly from equilibrium (isotherm) data, with a single parameter fitted to column data. It reproduced full curves with R² above 0.95, including the roll-up of the weaker compound.
+
+Abstract: We introduce a novel approach for predicting fixed-bed adsorption involving two competing contaminants. The method leads to simple analytical expressions for the concentrations and amount adsorbed throughout the column during an experiment. It primarily relies on equilibrium (isotherm) data, with just a single parameter fitted to breakthrough data. The advantage of employing the isotherm is that the coefficients are obtained using a range and combination of concentrations ensuring a wide range of validity. The isotherm analysis provides key information such as shifts in breakthrough time due to competition, the magnitude of the roll-up effect and relations between adsorption and displacement rates. From the breakthrough data we are able to determine the coefficient describing the rate at which the dominant species replaces the other species and from this all other coefficients may be calculated. Although the dynamic model neglects desorption it is accounted for through the isotherm analysis. The method is validated against novel and literature-based competitive column experiments, where the isotherm-based predictions reproduce full curves with R² > 0.95 and a low relative error. Compared to a previous travelling wave approximation, on which this work is based, the present approach yields similar accuracy with the added advantage of providing physically interpretable parameters and allowing predictions of half-times and roll-up height over a wider range of validity. This may then be used to reduce experimental effort while maintaining strong predictive performance.
+
+Results and conclusions:
+- The isotherm analysis gives the shift in breakthrough time caused by competition, the height of the roll-up and the relation between adsorption and displacement rates.
+- One parameter, the rate at which the dominant compound replaces the other, is fitted to breakthrough data; the remaining coefficients follow from it.
+- Predictions reproduced full curves from new and published experiments with R² above 0.95, with parameters that have a physical meaning and a wider range of validity than the earlier travelling-wave approach.
+
+---
+
+## Upcycling pyrolyzed biowaste into functional alkali-activated biochar for hydrogen sulphide capture
+
+Authors: Begoña Ruiz, R.R. Gil, Carla Canals-Batlle, Hèctor Monclús, Maria J. Martín, Enrique Fuente, Alba Cabrera-Codony
+Reference: Waste Management & Research, published online (2026)
+DOI: https://doi.org/10.1177/0734242x261441124
+Page: https://cabrera-codony.github.io/papers/ruiz-2026-upcycling-pyrolyzed-biowaste-functional.html
+PDF: https://cabrera-codony.github.io/pdf/ruiz-2026-upcycling-pyrolyzed-biowaste-functional.pdf
+Open copy: https://zenodo.org/records/25797032
+Research line: Gas treatment and CO₂ capture
+Keywords: Biochar and waste-derived adsorbents
+
+Summary: Residues from the leather industry were turned into an activated biochar that captured 288 mg of hydrogen sulphide per gram, against 150 mg for conventional coal-based carbons.
+
+Abstract: Hydrogen sulphide (H₂S) is a hazardous gas that requires effective removal. In this study, biochar derived from vegetable-tanned, chrome-free leather industry residues was produced via pyrolysis at controlled temperatures 750°C and chemically activated using KOH and NaOH (ratios 0.36:1-3:1) to evaluate porosity development and surface chemistry modifications. Additionally, different washing methods (acid, alkaline, and hot water) were tested, with hot water washing proving effective in preserving oxygen functionalities in the optimal sample. The obtained activated biochar were evaluated as a sustainable alternative to commercial adsorbents for H₂S removal. Adsorption experiments revealed that KOH-activated biochar exhibited the highest H₂S uptake, reaching 288 mg/g, outperforming conventional coal-based activated carbons (ACs; 150 mg/g). The activation process significantly influenced material properties and adsorption efficiency, with KOH activation leading to enhanced microporosity, increased surface basicity, and improved gas-solid interactions. The study also examined adsorption mechanisms, highlighting the contributions of physisorption, chemisorption, and catalytic oxidation in sulphide retention. These findings demonstrate the potential of biochar-based adsorbents for gas purification applications. In addition, a techno-economic assessment supports the feasibility of utilizing biochar as a cost-effective and sustainable alternative to fossil-based ACs, reinforcing its role in waste valorization and circular economy strategies.
+
+Results and conclusions:
+- Biochar from vegetable-tanned leather residues, pyrolysed at 750 °C, is an effective precursor for H₂S adsorbents.
+- KOH activation gave the best material, with an uptake of 288 mg H₂S/g, through chemisorption and catalytic oxidation. NaOH-activated samples broke through quickly, which indicates mainly physisorption.
+- Surface area alone does not determine performance: surface chemistry and the alkaline mineral matter retained in the biochar govern H₂S retention.
+- Regeneration, and the reuse of the spent, sulphur-rich adsorbent, remain to be studied.
+
+---
+
+## An analytical breakthrough model for CO₂ adsorption on PEI-impregnated silica: Separating stoichiometric and structural effects of humidity
+
+Authors: Alba Cabrera-Codony, Marc Calvo-Schwarzwalder, Luis R. López, Abel Valverde, Sebastià Puig, Timothy G. Myers
+Reference: Carbon Capture Science & Technology 19, 100618 (2026)
+DOI: https://doi.org/10.1016/j.ccst.2026.100618
+Page: https://cabrera-codony.github.io/papers/cabrera-codony-2026-analytical-breakthrough-model-co2.html
+PDF: https://cabrera-codony.github.io/pdf/cabrera-codony-2026-analytical-breakthrough-model-co2.pdf
+Research line: Gas treatment and CO₂ capture; Process modelling
+Keywords: CO₂ capture; Adsorption column models
+
+Summary: Humidity raised the CO₂ capacity by 19 to 38%, yet 60 to 80% of the amine groups took no part in the capture. Making better use of them matters as much as the operating conditions.
+
+Abstract: Polyethyleneimine (PEI)-impregnated adsorbents are widely studied for CO₂ capture from dilute gas streams, but the mechanisms by which humidity enhances uptake remain difficult to separate quantitatively. Water both hydrolyses carbamate—a stoichiometric effect that raises the theoretical capacity—and plasticises the polymer—a structural effect that may increase amine accessibility. Here we derive an analytical breakthrough model that quantifies the humidity-induced capacity enhancement separately from the structural accessibility of the dry sorbent. Starting from the zwitterion mechanism, the model reduces to a travelling-wave solution characterised by three quantities: an effective degree of hydrolysis that captures the stoichiometric effect of water, an accessible amine fraction that captures the structural accessibility of the dry sorbent, and a single fitted kinetic parameter. We validate the model against fixed-bed data on three PEI–fumed silica sorbents (800 and 25,000 g/mol PEI, at 20 and 50 wt% loadings) tested at 1500 ppm CO₂ under dry and humid conditions (60% RH). The effective degree of hydrolysis ranges from 0.32 to 0.56 and varies across materials at the same relative humidity, indicating that the response to humidity is material-specific. The accessible amine fraction decreases from 0.40 to 0.23 with increasing loading and from 0.23 to 0.20 with increasing molecular weight. The kinetic constant for the high-molecular-weight material is nearly fivefold lower under dry conditions, consistent with diffusional constraints from chain entanglement. The model reproduces all breakthrough curves with R² ≥ 0.95. The fraction of amine groups not participating in zwitterion-mediated capture (60–80% of total) limits capacity at least as much as the stoichiometric benefit of humidity (19–38% capacity increase), suggesting that improving amine utilisation is as important as optimising operating conditions. The analytical framework provides a practical tool for sorbent comparison and design.
+
+Results and conclusions:
+- The model describes each sorbent with an effective degree of hydrolysis (the effect of water), an accessible amine fraction (the structure of the dry sorbent) and one fitted kinetic parameter.
+- At 60% relative humidity the degree of hydrolysis ranged from 0.32 to 0.56, so the response to humidity depends on the material. The accessible amine fraction fell from 0.40 to 0.23 with higher loading.
+- The model reproduced all breakthrough curves with R² of at least 0.95.
+- Between 60 and 80% of the amine groups took no part in capture, which limits capacity at least as much as humidity improves it (19 to 38%).
+
+---
+
+## Mapping the UV response of natural organic matter to chlorination: From fraction-resolved fingerprints to operational monitoring of DBP formation
+
+Authors: Meritxell Valenti-Quiroga, Alba Cabrera-Codony, Pepus Daunis-i-Estadella, Marta Mulet, Andreu Fargas-Marquès, Hèctor Monclús, Maria J. Martín
+Reference: Water Research X 31, 100545 (2026)
+DOI: https://doi.org/10.1016/j.wroa.2026.100545
+Page: https://cabrera-codony.github.io/papers/valenti-quiroga-2026-mapping-uv-response-natural.html
+PDF: https://cabrera-codony.github.io/pdf/valenti-quiroga-2026-mapping-uv-response-natural.pdf
+Research line: Drinking water and water reuse
+Keywords: Natural organic matter and DBPs
+
+Summary: Measuring UV absorbance at four wavelengths instead of one improved the prediction of trihalomethanes, a group of chlorination by-products (R² of 0.85 against 0.75).
+
+Abstract: Predicting disinfection by-product (DBP) formation in drinking water requires optical surrogates that are both mechanistically grounded and operationally feasible. While UV absorbance at 254 nm (A254) is widely used, its performance is inconsistent across water sources and it provides limited insight into DBPs speciation. This study develops a data-driven framework to identify multiple and non-redundant UV wavelengths based on chlorine-induced spectral changes in humic substances (HS), the dominant and most reactive fraction of natural organic matter in surface waters. Using HPSEC-DAD-OCD analysis of samples from three drinking water treatment plants with contrasting drinking water sources differing in NOM composition and bromide levels (bromine-rich river vs low-bromide reservoir), differential absorbance spectra (DAS) of HS were subjected to hierarchical clustering, consistently identifying four spectral domains represented by wavelengths at 220, 252, 290, and 362 nm. These wavelengths capture complementary information on aromatic activation, electron-transfer chromophores and conjugated-system bleaching during chlorination. To assess practical applicability, the four wavelengths were transferred to bulk UV absorbance measurements and used to build predictive models. Validation with a fourth independent plant (n = 80, 10-fold cross-validation) demonstrated that the multiwavelength model (MWL4) significantly outperformed conventional surrogates, achieving R²CV = 0.90 for trichloromethane and 0.85 for total trihalomethanes, compared to 0.77 and 0.75 with A254. For brominated species and haloacetic acids, essentially unpredictable with A254 (R²CV < 0.10), MWL4 achieved moderate but meaningful accuracy (R²CV = 0.47–0.58). This framework provides a chemically grounded approach for operational DBP risk assessment, with initial validation at an independent site.
+
+Results and conclusions:
+- Chlorine-induced changes in the UV spectra of humic substances grouped into four domains, represented by 220, 252, 290 and 362 nm.
+- A model using the four wavelengths, validated at a fourth, independent plant, predicted trichloromethane (R² = 0.90) and total trihalomethanes (0.85) better than absorbance at 254 nm (0.77 and 0.75).
+- For brominated species and haloacetic acids, which A254 cannot predict, the model reached moderate accuracy (R² of 0.47 to 0.58).
+- The measurements were made on unfractionated samples with a bench-top spectrophotometer, and the four wavelengths fall within the range of commercial in-line UV sensors. Real-time monitoring is therefore possible, once the model is validated on more source waters.
+
+---
+
+## An optimization model for the energy management of the network of tanks in a drinking water distribution system
+
+Authors: Franklin Djeumou Fomeni, M. Montaz Ali, David Abert-Fernández, Alba Cabrera-Codony, Hèctor Monclús
+Reference: International Transactions in Operational Research 33(4), 2709–2730 (2026)
+DOI: https://doi.org/10.1111/itor.13607
+Page: https://cabrera-codony.github.io/papers/djeumou-fomeni-2026-optimization-model-energy-management.html
+PDF: https://cabrera-codony.github.io/pdf/djeumou-fomeni-2026-optimization-model-energy-management.pdf
+Research line: Drinking water and water reuse; Process modelling
+Keywords: Digitalisation and decision support
+
+Summary: An optimisation model that schedules the storage tanks of a drinking water network to minimise electricity costs. In computational tests it cut operating costs by up to 38% while keeping the tanks supplied.
+
+Abstract: “L'eau c'est la vie” is a well-known French expression for “water is life,” which reflects the fact that water is undoubtedly the most vital resource in the world. The main mission for water utility companies is to convey and distribute water that is of acceptable quality to satisfy the demand of the population at any time of the day. In the recent years, achieving this mission has become very challenging for these companies. Indeed, on the one hand, the rapid growth of population and the expansion of urbanization have significantly increased the demand for water, while on the other hand, natural phenomenon, such as drought, as well as the impact of climate changes are making it almost impossible for water distribution companies to convey the right amount of water where and when it is needed. The presence of water storage tanks in a water distribution network is aimed at alleviating this pressure by storing water and distributing it later in response of the variability of the demand across the network. The management of the tanks of the network is done based on the assignment of three-level set points, which allows to meet the outflow demand of water from each tank, while maintaining the adequate flow rate through the network. The set points define the level at which the valves that enable inflow and outflow of water to the tank have to be switched on or off. However, operating the valves during different periods of the day to meet the water demand may yield extremely high operational cost because opening some of the valves will induce the running of pumps to maintain an adequate flow rate of water in the network. We present a network optimization model for managing the network of storage tanks in a drinking water distribution system while minimizing the total cost of electricity involved. Computational experiments have been conducted on up to three sets of distribution networks. The results show that our proposed optimization model can be used to reduce the operational cost of managing the network of storage tanks for a water distribution system by up to 38%, while still being able to maintain the right amount of water in the tanks.
+
+Results and conclusions:
+- The model sets the level set points of the storage tanks so that demand is met at the lowest electricity cost.
+- In computational experiments on up to three distribution networks, it reduced operating costs by up to 38% while keeping the right amount of water in the tanks.
+
+---
+
+## Metallacarborane-functionalized graphene oxide as a recyclable UVC/UVA photocatalyst for micropollutant removal
+
+Authors: Nabila Mimouni, Alba Cabrera-Codony, Clara Viñas, Francesc Teixidor, Enriqueta Anticó, Isabel Romero
+Reference: Journal of Environmental Chemical Engineering 13(6), 119643 (2025)
+DOI: https://doi.org/10.1016/j.jece.2025.119643
+Page: https://cabrera-codony.github.io/papers/mimouni-2025-metallacarborane-functionalized-graphene-oxide.html
+PDF: https://cabrera-codony.github.io/pdf/mimouni-2025-metallacarborane-functionalized-graphene-oxide.pdf
+Research line: Drinking water and water reuse
+Keywords: Advanced oxidation (AOP); Micropollutants
+
+Summary: A cobalt-based catalyst anchored on graphene oxide degraded four micropollutants (galaxolide, tonalide, chlorpyrifos and triclosan) under UV light in drinking water and wastewater effluent, and kept its activity over six cycles of reuse.
+
+Abstract: This study reports the application of a metallacarborane-based photocatalyst for the removal of organic micropollutants in water. The anionic θ-cobaltacarborane salt H[3,3’-Co(1,2-C₂B₉H₁₁)₂] (abbreviated as H[1]) was non-covalently linked onto amine-functionalized graphene oxide (GO@NH₂) to create a hybrid, recyclable photocatalyst (GO@NH₂-H[1]). Both the homogeneous and heterogeneous systems were evaluated under UVC and UVA irradiation for the degradation of four representative micropollutants - galaxolide (HHCB), tonalide (AHTN), chlorpyrifos (CPS), and triclosan (TCS) - in ultrapure water, drinking water (DW), and wastewater effluent (WW). The homogeneous protonated θ-cobaltacarborane photocatalyst, H[1] alone, exhibited high activity under UVC even at low catalyst loading, while UVA-driven degradation required aeration to reach high efficiencies. The heterogeneous system, GO@NH₂-H[1], showed excellent activity under both light sources, and effective performance across all matrices. While CPS and TCS were more persistent, aeration notably enhanced their degradation under UVA. Transformation products were characterized by UHPLC-QTOF, confirming limited formation of toxic intermediates. A mechanistic pathway involving photoexcited Co(III) species, superoxide, and hydroxyl radicals was proposed. The catalyst retained its activity over six reuse cycles, with low leaching and good reusability, demonstrating high stability and photochemical robustness. These findings introduce metallacarborane-based photocatalysis as a green, oxidant-free, and reusable approach for emerging contaminant removal, supporting its potential integration in advanced water treatment technologies.
+
+Results and conclusions:
+- The dissolved catalyst was highly active under UVC at low loading; under UVA it needed aeration.
+- Anchored on graphene oxide, it worked under both light sources in ultrapure water, drinking water and wastewater effluent. Triclosan was fully degraded under UVC, and chlorpyrifos needed aeration under UVA.
+- Few transformation products were formed, none of them highly toxic or persistent, and the catalyst kept its activity over six cycles with little leaching.
+
+---
+
+## An analytical model for column adsorption with two competing contaminants
+
+Authors: Marc Calvo-Schwarzwalder, Timothy G. Myers, Alba Cabrera-Codony, Abel Valverde
+Reference: International Journal of Heat and Mass Transfer 245, 127004 (2025)
+DOI: https://doi.org/10.1016/j.ijheatmasstransfer.2025.127004
+Page: https://cabrera-codony.github.io/papers/calvo-schwarzwalder-2025-analytical-model-column-adsorption.html
+Research line: Process modelling
+Keywords: Adsorption column models; Competitive adsorption; VOCs and siloxanes
+
+Summary: An analytical model for a column in which two contaminants compete and the stronger one displaces the weaker. It matched data for siloxanes, toluene and n-decane on activated carbon with R² above 0.98.
+
+Abstract: We develop a mathematical model to describe an adsorption process where two contaminants are simultaneously removed from a fluid mixture as it flows through a packed column. Both species compete to occupy the available sites, including displacing previously attached molecules. The system of governing equations involves mass balances for the two species coupled to an attachment model. In the common situation, where one contaminant is more strongly adsorbed than the other, the analysis may be split between two distinct regions — one where competition dominates the adsorption process and all of the first contaminant is eventually captured and a second region, ahead of the first, where only the weaker contaminant remains and so is able to be adsorbed without being displaced. In both regions, it is possible to find travelling waves which may be used to construct an analytical expression for the breakthrough curves. To verify this, a numerical solution is developed and compared with the approximate analytical solutions. The model results are then verified against experimental data for the capture of siloxanes, toluene and n-decane on activated carbon, obtaining excellent agreement with R² > 0.98 in the cases examined.
+
+Results and conclusions:
+- Where one contaminant is adsorbed more strongly, the column splits into two regions: one where competition dominates, and one ahead of it where only the weaker contaminant remains.
+- Travelling-wave solutions in both regions give an analytical expression for the breakthrough curves, confirmed by a numerical solution.
+- The model matched data for siloxanes, toluene and n-decane on activated carbon with R² above 0.98.
+
+---
+
+## Fostering the performance and stability of the high-rate activated sludge process: Biomass dynamics, oxygen consumption and clarifier operation
+
+Authors: Joan Canals, Alba Cabrera-Codony, Oriol Carbó, Andrea Turolla, Sara García, Juan M. Lema, Hèctor Monclús
+Reference: Journal of Environmental Chemical Engineering 13(3), 116165 (2025)
+DOI: https://doi.org/10.1016/j.jece.2025.116165
+Page: https://cabrera-codony.github.io/papers/canals-2025-fostering-performance-stability-high.html
+Research line: Wastewater treatment and resource recovery
+Keywords: Carbon redirection (HRAS)
+
+Summary: Over 497 days at demonstration scale, keeping the solids concentration in the reactor between 1800 and 2100 mg/L kept high-rate activated sludge stable. The process removed 58% of the organic matter while oxidising only about 7%.
+
+Abstract: The optimization of performance and long-term stability of a demonstration-scale High-Rate Activated Sludge (HRAS) pilot plant for treating urban wastewater treatment (35 m³ d⁻¹) was evaluated over 497 days. Maintaining the mixed liquor suspended solids (MLSS) concentration between 1800 and 2100 mg L⁻¹ through waste sludge adjustment stabilizes the operation, preventing biomass washout and sludge bulking. Despite significant fluctuations in influent chemical oxygen demand (COD), ranging from 340 to 1580 mg L⁻¹, the system consistently achieved an organic removal ratio of 58 %, even under elevated loading conditions, with a low oxidation rate of only 6.9 % ± 3.6 %. Oxygen management was crucial for a high system's performance. The oxygen uptake rate (OUR) ranged from 31 to 54 mg O₂ L⁻¹ h⁻¹, and the specific oxygen consumption (SOC) averaged 0.9 kg O₂ kg CODrem⁻¹. The study highlighted the potential of using soluble COD SOC as an effective parameter for optimizing oxygen supply. The study also evaluated solids removal efficiency using clarifiers of different diameters. The influent suspended solids (SS) removal efficiency increased from 71 % in a 1.0 m diameter clarifier to 85 % in a 1.4 m. The HRAS efficiently acted as a filter for the SS influent's peak loads, buffering the load to the CAS process. A detailed sludge stratification analysis revealed a balanced biomass distribution between the reactor and clarifier, with 50 % of the total biomass retained in the clarifier. Solids flux analysis confirmed that the system was not limited by solids loading but rather by hydraulic loading, with potential improvements achievable through optimization of the overflow rate (OFR).
+
+Results and conclusions:
+- Keeping the mixed liquor solids at 1800 to 2100 mg/L by adjusting sludge wasting prevented biomass washout and bulking.
+- The plant removed 58% of the organic matter even at high loads, while oxidising only 6.9%.
+- A wider clarifier raised solids removal from 71% (overflow rate of 1.6 m/h) to 85% (0.8 m/h). The system was limited by hydraulic loading, not by solids loading.
+- Half of the biomass was held in the clarifier, and the process buffered peak loads of solids before the conventional stage.
+
+---
+
+## Activated char embedded in biodegradable film for antimicrobials removal: Towards sustainable water purification
+
+Authors: Francesca Merlo, Alba Cabrera-Codony, Riccardo Ghiglione, Andrea Speltini, Clàudia Fontàs, Enriqueta Anticó, Antonella Profumo
+Reference: Journal of Hazardous Materials 490, 137768 (2025)
+DOI: https://doi.org/10.1016/j.jhazmat.2025.137768
+Page: https://cabrera-codony.github.io/papers/merlo-2025-activated-char-embedded-biodegradable.html
+PDF: https://cabrera-codony.github.io/pdf/merlo-2025-activated-char-embedded-biodegradable.pdf
+Research line: Drinking water and water reuse
+Keywords: Biochar and waste-derived adsorbents; Micropollutants
+
+Summary: A biodegradable film loaded with activated char from biomass removed up to 80% of fluoroquinolone antimicrobials from drinking water, river water and wastewater, and could be reused five times.
+
+Abstract: The development of sustainable materials toward efficient pollutant removal is crucial for water remediation. Following a waste-to-wealth approach, we report a novel preparation of biodegradable film embedded with a biomass-derived activated char and its effective application for the removal of fluoroquinolones from aqueous solutions. The presence of these antimicrobials contributes to the worrying increase of environmental antimicrobial resistance and ecotoxicity since they are emerging and harmful pollutants, and requires effective solution for their removal. The impact of different parameters on the sorptive performance was evaluated (e.g., type of polymeric support and char, amount of char), revealing that the removal process strongly depends on the type and amount of activated char used, whereas the polycaprolactone only acts as a support immobilizing the char and facilitating the sample treatment. By simply suspending the film in the aqueous sample, it is possible to adsorb the target contaminants, with removal efficiency up to 80 % in 240 min and satisfactory cumulative sorption capacity (Q up to 14,000 μg g⁻¹) in competitive conditions. The sorption process obeys second-order kinetics in all the water samples tested (potable water, river water and wastewater). Notably, the film demonstrated continued stable removal capabilities over multiple uses (up to five). This work provides a new strategy for exploring a novel and efficient film for water purification.
+
+Results and conclusions:
+- Removal depended on the type and amount of activated char; the polycaprolactone only acts as a support.
+- Suspended in the sample, the film removed up to 80% of the fluoroquinolones in 240 minutes, in drinking water, river water and wastewater.
+- It kept its performance over five uses.
+- The study is a proof of concept: the film has not yet been tested in a treatment plant.
+
+---
+
+## From fly ashes of lignocellulose waste combustion to sustainable activated carbons for VOCs removal
+
+Authors: Begoña Ruiz, Alba Cabrera-Codony, R.P. Girón, Alba Anfruns, Maria J. Martín, Isabel Suárez-Ruiz, Enrique Fuente
+Reference: Sustainable Chemistry and Pharmacy 44, 101943 (2025)
+DOI: https://doi.org/10.1016/j.scp.2025.101943
+Page: https://cabrera-codony.github.io/papers/ruiz-2025-fly-ashes-lignocellulose-waste.html
+Research line: Gas treatment and CO₂ capture
+Keywords: Biochar and waste-derived adsorbents; Activated carbon; VOCs and siloxanes
+
+Summary: Fly ash from the combustion of eucalyptus bark was turned into activated carbons by activation with KOH or NaOH. The best materials adsorbed toluene from gas streams about as well as commercial carbons.
+
+Results and conclusions:
+- Activated carbons were made from the carbon-rich fraction of fly ash from eucalyptus bark combustion, by activation with KOH or NaOH.
+- Activation has to be balanced: excessive activation lowers the carbon content and raises the ash content.
+- The materials reached high surface areas and adsorbed toluene from gas streams, with a performance comparable to that of some commercial activated carbons.
+
+---
+
+## Mathematical modelling of flow and adsorption in a gas chromatograph
+
+Authors: Alba Cabrera-Codony, Abel Valverde, K. Born, Osman A. I. Noreldin, Timothy G. Myers
+Reference: Partial Differential Equations in Applied Mathematics 13, 101074 (2025)
+DOI: https://doi.org/10.1016/j.padiff.2025.101074
+Page: https://cabrera-codony.github.io/papers/cabrera-codony-2025-mathematical-modelling-flow-adsorption.html
+PDF: https://cabrera-codony.github.io/pdf/cabrera-codony-2025-mathematical-modelling-flow-adsorption.pdf
+Research line: Process modelling
+Keywords: Adsorption column models
+
+Summary: A model of how compounds travel through a gas chromatography column, reduced to a single integral equation. It agrees with experimental data and is much faster than earlier numerical approaches.
+
+Abstract: In this paper, a mathematical model is developed to describe the evolution of the concentration of compounds through a gas chromatography column. The model couples mass balances and kinetic equations for all components. Both single and multiple-component cases are considered with constant or variable velocity. Dimensional analysis is employed to identify negligible terms and so reduce the problem to the solution of a single integral equation. From this the concentration profile for all components may be determined (since they are scaled versions of each other). The full governing equations are also solved numerically to verify the analytical approach. Finally the analytical results are compared with experimental data, showing excellent agreement. This novel method is highly efficient and is significantly faster and simpler than previous numerical approaches.
+
+Results and conclusions:
+- Dimensional analysis reduces the model to a single integral equation, from which the concentration profile of every component follows.
+- The analytical results agree with the numerical solution of the full equations and with experimental data.
+- The method is much faster and simpler than previous numerical approaches.
+
+---
+
+## In-depth analysis of natural organic matter fractions in drinking water treatment performance: Fate and role of humic substances in trihalomethanes formation potential
+
+Authors: Meritxell Valenti-Quiroga, Alba Cabrera-Codony, Pere Emiliano, Fernando Valero, Hèctor Monclús, Maria J. Martín
+Reference: Science of the Total Environment 954, 176600 (2024)
+DOI: https://doi.org/10.1016/j.scitotenv.2024.176600
+Page: https://cabrera-codony.github.io/papers/valenti-quiroga-2024-depth-analysis-natural-organic.html
+PDF: https://cabrera-codony.github.io/pdf/valenti-quiroga-2024-depth-analysis-natural-organic.pdf
+Research line: Drinking water and water reuse
+Keywords: Natural organic matter and DBPs
+
+Summary: Tracks the fractions of dissolved organic matter through three drinking water plants. Coagulation removed the larger molecules and activated carbon the smaller ones, and the humic sub-fractions were closely linked to trihalomethane formation.
+
+Abstract: In this study we investigate the compositional changes in dissolved organic matter (DOM) fractions across diverse water sources and treatment processes in three Drinking Water Treatment Plants (DWTPs). High-Performance Size Exclusion Chromatography coupled with Diode Array Detection and Organic Carbon Detection (HPSEC-DAD-OCD) was employed to characterize DOM fractions, offering insights into treatment optimization. We examine bulk water parameters, DOM distributions, and the efficiency of treatment trains in reducing DOM fractions. Results reveal distinct DOM composition profiles in river-sourced versus reservoir-sourced waters, with implications for treatment processes. Coagulation, Granular Activated Carbon (GAC) adsorption, Electrodialysis Reversal (EDR), and Ion Exchange (IEX) were evaluated for their efficacy in removing DOM fractions. The analysis highlights the effectiveness of coagulation in reducing high molecular weight (MW) fractions, while GAC filtration targets lower MW fractions. EDR shows significant removal of anions and aromatics, while IEX demonstrates high removal efficiencies for removing humic substances (HS) fractions. Spectroscopic analysis further elucidates changes HS sub-fractions and their role in disinfection by-products (DBP) formation. To quantitatively assess the relationship between HS sub-fractions and trihalomethane formation potentials (THMFP), Pearson correlation analysis were conducted, unveiling robust associations between HS sub-fractions and THM-FP that can be predicted by surrogate parameters such as A254.
+
+Results and conclusions:
+- River-sourced and reservoir-sourced waters had distinct profiles of dissolved organic matter.
+- Coagulation mainly removed the high molecular weight fractions and granular activated carbon the lower ones. Electrodialysis reversal removed anions and aromatics, and ion exchange was efficient for humic substances.
+- Humic sub-fractions correlated strongly with the trihalomethane formation potential, which can be predicted with surrogates such as A254.
+
+---
+
+## Biochar-based polymeric film as sustainable and efficient sorptive phase for preconcentration of steroid hormones in environmental waters and wastewaters
+
+Authors: Francesca Merlo, Enriqueta Anticó, Rachele Merli, Alba Cabrera-Codony, Clàudia Fontàs, Andrea Speltini, Antonella Profumo
+Reference: Analytica Chimica Acta 1308, 342658 (2024)
+DOI: https://doi.org/10.1016/j.aca.2024.342658
+Page: https://cabrera-codony.github.io/papers/merlo-2024-biochar-based-polymeric-film.html
+PDF: https://cabrera-codony.github.io/pdf/merlo-2024-biochar-based-polymeric-film.pdf
+Research line: Drinking water and water reuse
+Keywords: Biochar and waste-derived adsorbents; Micropollutants
+
+Summary: A thin film of cellulose triacetate and wood-derived biochar extracts steroid hormones from river water and wastewater effluent, so that they can be measured at concentrations of nanograms per litre.
+
+Abstract: Background: The environmental impact of sample preparation should be minimized through simplification of the procedures and the use of natural, renewable and/or reusable materials. In such scenario, thin-film microextraction fulfils the former criteria, as it enables few steps and miniaturization, thus small amount of extraction phase. At the same time, the use of sorbents such as biochars obtained from biomass waste is even more promoted due to their availability at low cost and increased life-cycle in a circular economy vision. However, it is not always easy to combine these criteria in sample preparation. Results: A thin film microextraction was developed for the determination of steroids in aqueous samples, entailing a membrane made of cellulose triacetate and a wood-derived biochar (Nuchar®) as carbon precursor. Different characterization techniques showed the successful preparation, whereas the sorption kinetics experiments demonstrated that biochar is responsible for the extraction with the polymer acting as a smart support. After a study about membranes' composition in terms of biochar amounts (4 %, 10 %, 16 % wt) and type of synthesis set up, the ceramic 3D-mold was selected, achieving reproducible and ready-to-use membranes with composition fixed as 10 %. Different elution conditions, viz. type and time of agitation, type, composition and volume of eluent, were evaluated. The final microextraction followed by HPLC-MS/MS quantification was successfully validated in river and wastewater treatment plant effluent samples in terms of accuracy (R% 64-123 %, RSD < 19 % in river; R% 61-118 %, RSD < 18 % in effluent, n = 4), sensitivity (MQLs 0.2-8.5 ng L⁻¹) and robustness. Significance: This novel biochar-based polymeric film proved to be a valid and sustainable sorbent, in terms of extraction capability, ease of preparation and greenness. By comparison with literature and the greenness evaluation with the most recent metric tools, this method expands the potential applicability of the thin-film microextraction and opens up innovative scenarios for sustainable procedures entailing the use of biochars entrapped in bio-polymers.
+
+Results and conclusions:
+- The biochar is responsible for the extraction (efficiency of at least 68% after 8 h); the cellulose triacetate acts as a support. A film with 10% biochar gave reproducible, ready-to-use membranes.
+- With HPLC-MS/MS, the method was validated in river water and wastewater effluent, with quantification limits of 0.2 to 8.5 ng/L.
+- The procedure scored well on recent greenness metrics.
+
+---
+
+## Indoor CO₂ direct air capture and utilization: Key strategies towards carbon neutrality
+
+Authors: L.R. López, Paolo Dessì, Alba Cabrera-Codony, Lucas Rocha-Melogno, N.J.R. Kraakman, Maria Dolors Balaguer, Sebastià Puig
+Reference: Cleaner Engineering and Technology 20, 100746 (2024)
+DOI: https://doi.org/10.1016/j.clet.2024.100746
+Page: https://cabrera-codony.github.io/papers/lopez-2024-indoor-co2-direct-air.html
+PDF: https://cabrera-codony.github.io/pdf/lopez-2024-indoor-co2-direct-air.pdf
+Research line: Gas treatment and CO₂ capture
+Keywords: CO₂ capture; Reviews
+
+Summary: A review of materials and technologies for capturing CO₂ from indoor air, with a scenario in which the captured CO₂ is converted into fuels and an estimate of its economic feasibility.
+
+Abstract: Direct air capture (DAC) is a promising technology that can help to remove carbon dioxide (CO₂) from the air. One application of DAC is indoor CO₂ direct air capture (iCO₂-DAC). A wide range of materials with unique properties for CO₂ capture have been investigated, including porous materials, zeolites, and metal-organic frameworks. The selection of suitable materials for iCO₂-DAC depends on several factors, such as cost, CO₂ adsorption capacity, and stability. The development of new materials with improved properties for iCO₂-DAC is an active research area. The captured CO₂ can serve as a renewable carbon source to produce biofuels for internal use (e.g., for heating purposes), decreasing the environmental impact of buildings. This review article highlights the importance of iCO₂-DAC to improve indoor air quality in buildings and boost the circular economy. We discuss the available carbon capture technologies and materials, discussing their properties and focusing on those potentially applicable to indoor environments. We also provide a hypothetic scenario where CO₂ is captured from different indoor environments and transformed into sustainable fuels by using an emerging carbon capture and utilization technology (microbial electrosynthesis). Finally, we evaluate the economic feasibility of such an innovative approach in comparison to the use of traditional, fossil-based fuels.
+
+Results and conclusions:
+- Reviews the materials for CO₂ capture that could work indoors, with their cost, capacity and stability.
+- Presents a scenario in which CO₂ captured indoors is converted into fuels by microbial electrosynthesis.
+- Compares the economics of this approach with conventional, fossil-based fuels.
+
+---
+
+## Competitive heavy metal adsorption on pinecone shells: Mathematical modelling of fixed-bed column and surface interaction insights
+
+Authors: Marwa Ben Amar, Maryam Mallek, Abel Valverde, Hèctor Monclús, Timothy G. Myers, Victòria Salvadó, Alba Cabrera-Codony
+Reference: Science of the Total Environment 917, 170398 (2024)
+DOI: https://doi.org/10.1016/j.scitotenv.2024.170398
+Page: https://cabrera-codony.github.io/papers/ben-amar-2024-competitive-heavy-metal-adsorption.html
+PDF: https://cabrera-codony.github.io/pdf/ben-amar-2024-competitive-heavy-metal-adsorption.pdf
+Research line: Process modelling
+Keywords: Biochar and waste-derived adsorbents; Adsorption column models; Competitive adsorption
+
+Summary: Pinecone shells removed heavy metals from water in a fixed-bed column, with capacities of 66 mg/g for lead and 11 mg/g for copper. The Sips model described the breakthrough curves, and lead was adsorbed in preference to copper and cadmium.
+
+Abstract: Pinecone shells are assessed as a cost-effective biosorbent for the removal of metal ions Pb(II), Cu(II), Cd(II), Ni(II), and Cr(VI) in a fixed-bed column. Influent concentration, bed height, and flowrate are studied to improve efficiency. The breakthrough data is well fitted by the Sips adsorption model, suggesting a surface complexation mechanism, with maximum adsorption capacities of 11.1 mg/g for Cu(II) and 66 mg/g for Pb(II). In multimetal solutions, the uptake sequence at breakthrough and saturation is Pb(II) > Cu(II) > Cd(II). Characterization via FTIR and XRD reveals carboxyl and hydroxyl functional groups interacting with metal ions. Ca(II) does not compete with Pb(II), Cu(II), and Cd(II) adsorption, highlighting the ability of pinecone to adsorb heavy metals via surface complexation. Its application in the treatment of industrial effluents containing Cu(II), Ni(II), and Cr(VI) is explored. The study investigates bed media regeneration via eluting adsorbed metal ions with hydrochloric acid solutions. The potential of pinecone shells as an efficient biosorbent for removing toxic metal ions from industrial wastewater is emphasized. These findings enhance our understanding of the adsorption mechanism and underscore the fixed-bed column system's applicability in real-world scenarios, addressing environmental concerns related to heavy metal contamination of industrial effluents.
+
+Results and conclusions:
+- Maximum capacities were 11.1 mg/g for Cu(II) and 66 mg/g for Pb(II). The Sips model fitted the breakthrough data, consistent with surface complexation.
+- In mixtures, uptake followed Pb(II) > Cu(II) > Cd(II), and calcium did not compete.
+- The bed could be regenerated with hydrochloric acid, and was tested with industrial effluents containing copper, nickel and chromium.
+
+---
+
+## Nutrients removal by high-rate activated sludge and its effects on the mainstream wastewater treatment
+
+Authors: Joan Canals, Alba Cabrera-Codony, Oriol Carbó, Mercè Baldi, Belén Gutiérrez, Antonio Ordoñez, Maria J. Martín, Manel Poch, Hèctor Monclús
+Reference: Chemical Engineering Journal 479, 147871 (2024)
+DOI: https://doi.org/10.1016/j.cej.2023.147871
+Page: https://cabrera-codony.github.io/papers/canals-2024-nutrients-removal-high-rate.html
+PDF: https://cabrera-codony.github.io/pdf/canals-2024-nutrients-removal-high-rate.pdf
+Open copy: https://zenodo.org/records/25799348
+Research line: Wastewater treatment and resource recovery
+Keywords: Carbon redirection (HRAS)
+
+Summary: Over 497 days, high-rate activated sludge removed 56% of the total phosphorus and 23% of the Kjeldahl nitrogen, mainly by capturing particles rather than through biological pathways.
+
+Abstract: Conventional wastewater treatment technologies often involve energy-intensive processes, creating a need for more sustainable and efficient solutions. The high-rate activated sludge (HRAS) process, characterized by short sludge and hydraulic retention times, demonstrates proficient chemical oxygen demand (COD) removal with minimal oxidation and energy expenditure, positioning it as a promising approach for achieving energy-efficient wastewater treatment. This study addresses the nutrient removal efficiency of a demonstration-scale pilot plant (35 m³·d⁻¹) operating for 497 days. It investigates the correlation between nutrient removal efficiencies, COD fractions, and suspended solids removal in real wastewater, without primary clarification. The process consistently achieves average removal efficiencies: 23% for total Kjeldahl Nitrogen (TKN), 7.3% for N-NH₄⁺, 56% for total phosphorus (TP), and 11% for P-PO₄³⁻. The superior TP removal is attributed to the high particulate influent fractions (81%), underscoring the pivotal role of settling efficiency. The HRAS process effectively controls TP peak values, although its influence on TKN peaks is somewhat limited. This underscores HRAS's proficiency in mitigating phosphorus spikes in influent wastewater. In contrast, the lower TKN removal is associated with diminished particulate inlet fractions (46%). Nutrient removal mechanisms in HRAS mirror those of COD, primarily revolving around adsorption and entrapment processes, as opposed to conventional biological pathways. It also highlights the independence of oxidized COD, nitrogen, and phosphorus removal. Furthermore, a comprehensive analysis of the COD/TKN within HRAS effluent unveils the presence of a short-cut nitrification/denitrification process, supplemented by Anammox in the sidestream, as the most suitable pathway for downstream nitrogen removal. This revelation signifies a substantial advancement and positions HRAS as a potential initial stage of a partial nitritation/Anammox (PN/A) process within mainstream wastewater treatment.
+
+Results and conclusions:
+- Average removals were 23% for Kjeldahl nitrogen and 56% for total phosphorus, above those of a conventional primary clarifier.
+- Removal followed the particulate fractions of the influent (81% for phosphorus, 46% for nitrogen): adsorption and entrapment dominate, and settling efficiency is decisive.
+- Nitrogen and phosphorus removal were independent of COD oxidation.
+- The effluent COD/TKN ratio makes short-cut nitrogen removal, with Anammox in the sidestream, the most suitable downstream process.
+
+---
+
+## Investigating the impact of adsorbent particle size on column adsorption kinetics through a mathematical model
+
+Authors: Abel Valverde, Alba Cabrera-Codony, Marc Calvo-Schwarzwalder, Timothy G. Myers
+Reference: International Journal of Heat and Mass Transfer 218, 124724 (2024)
+DOI: https://doi.org/10.1016/j.ijheatmasstransfer.2023.124724
+Page: https://cabrera-codony.github.io/papers/valverde-2024-investigating-impact-adsorbent-particle.html
+Open copy: https://recercat.cat/bitstream/2072/537450/1/InvestigatingImpact.pdf
+Research line: Process modelling
+Keywords: Adsorption column models
+
+Summary: Breakthrough curves change shape with the size of the adsorbent particles, which standard column models ignore. The new model includes diffusion into the particles and fits experimental data better than earlier models.
+
+Abstract: Experimental data demonstrates that the breakthrough curves of column adsorption exhibit qualitative differences related to the size of the adsorbent particles. Standard models do not account for particle size, consequently, in this paper we develop a new formulation that incorporates the diffusion of the adsorbate into the adsorbent particles. Two kinetic models are considered, Langmuir adsorption and a linear driving force. Approximate analytical solutions are developed for these two models coupled to mass flow and intra-particle diffusion equations. The accuracy of the analytical solutions is verified through comparison with numerical solutions of the full mathematical model. Comparison with experimental data confirms that the new analytical solutions show better agreement than previous models. However, in certain cases, neither form of model predicts the behaviour suggesting a combination of different effects contribute to the breakthrough form.
+
+Results and conclusions:
+- The new formulation includes the diffusion of the adsorbate into the adsorbent particles, for both Langmuir kinetics and a linear driving force.
+- Its approximate analytical solutions match the numerical solution of the full model, and fit experimental data better than earlier models.
+- In some cases neither model predicts the behaviour, which suggests that several effects combine to shape the breakthrough curve.
+
+---
+
+## High-rate activated sludge at very short SRT: Key factors for process stability and performance of COD fractions removal
+
+Authors: Joan Canals, Alba Cabrera-Codony, Oriol Carbó, Josefina Torán, Maria J. Martín, Mercè Baldi, Belén Gutiérrez, Manel Poch, Antonio Ordoñez, Hèctor Monclús
+Reference: Water Research 231, 119610 (2023)
+DOI: https://doi.org/10.1016/j.watres.2023.119610
+Page: https://cabrera-codony.github.io/papers/canals-2023-high-rate-activated-sludge.html
+PDF: https://cabrera-codony.github.io/pdf/canals-2023-high-rate-activated-sludge.pdf
+Research line: Wastewater treatment and resource recovery
+Keywords: Carbon redirection (HRAS)
+
+Summary: At a sludge age of only 0.2 days, a pilot plant removed 57% of the organic matter while oxidising 6.9%. The solids concentration in the reactor, rather than the sludge age itself, was the best parameter for keeping the process stable.
+
+Abstract: In high-rate activated sludge (HRAS) processes, reducing the solid retention time (SRT) minimizes COD oxidation and allows to obtain the maximum energy recovery. The aim of this research was to operate a pilot plant with an automatic control strategy to assure the HRAS process stability and high COD fractions removal at very low SRT. This study combines simulation and experimental tools (pilot plant 35 m³·d⁻¹) operating at SRT (0.2 d), HRT (0.6 h) and DO (0.5 mg·L⁻¹) treating high-strength raw wastewater, at 18-26°C, at variable flow. The research includes the effects of temperature, influent concentration and MLSS reactor concentration over the sCOD, cCOD and pCOD removal. The study points out that the best parameter to control the HRAS at a low SRT is not strictly the SRT but rather the reactor MLSS concentration: operating at 2,000 ± 200 mg·L⁻¹ assured a stable process despite the large influents variation. Low SVI values of 50-70 ml·g⁻¹ indicated the good settling properties of the biomass. With only a 6.9% COD oxidation, a high organic matter removal (57 ± 9% for COD and 56 ± 10% for BOD₅), was reached. The high removal efficiencies for pCOD (74%) compared to the (29%) for sCOD and (12%) for cCOD also confirmed the importance of settling efficiency and stability in the HRAS. The direct correlation between COD influent and COD removal makes advisable to use the HRAS as a replacement of the primary clarifier. The HRAS acted efficiently as a filter for COD and pCOD peak loads and, in a lesser extent, for BOD₅, while sCOD peaks were not buffered. The adopted model presented a good fit for COD fractions except for pCOD when the temperature exceeds 23 °C.
+
+Results and conclusions:
+- The pilot plant ran at a sludge age of 0.2 days and a hydraulic retention time of 0.6 hours on high-strength raw wastewater.
+- Controlling the mixed liquor solids at 2000 ± 200 mg/L kept the process stable despite large variations in the influent.
+- It removed 57% of the COD with only 6.9% oxidised. Particulate COD was removed far more (74%) than soluble (29%) or colloidal COD (12%), so settling is decisive.
+- The process buffered peak loads and is a suitable replacement for the primary clarifier.
+
+---
+
+## On the development of a consistent mathematical model for adsorption in a packed column (and why standard models fail)
+
+Authors: Timothy G. Myers, Alba Cabrera-Codony, Abel Valverde
+Reference: International Journal of Heat and Mass Transfer 202, 123660 (2023)
+DOI: https://doi.org/10.1016/j.ijheatmasstransfer.2022.123660
+Page: https://cabrera-codony.github.io/papers/myers-2023-development-consistent-mathematical-model.html
+PDF: https://cabrera-codony.github.io/pdf/myers-2023-development-consistent-mathematical-model.pdf
+Research line: Process modelling
+Keywords: Adsorption column models
+
+Summary: Shows why widely used breakthrough models such as Bohart-Adams and Yoon-Nelson often violate their own assumptions, and derives an analytical solution based on the Sips equation that fits a wide range of data consistently.
+
+Abstract: In this paper we investigate the standard one-dimensional model for adsorption of a contaminant in a packed column. Initially we focus on two mass sink models: a full nonlinear Langmuir equation, including adsorption and desorption and the linearised version which neglects the local concentration. Travelling wave solutions are developed for both cases, providing exact analytical formulae for the concentration and adsorbed fraction throughout the column. Comparison is made with experimental data for the adsorption of toluene on activated carbon (dominated by physical adsorption) and Cr(III) on zeolite NaX (dominated by ion exchange). For toluene the nonlinear model provides good agreement but it is less accurate for Cr(III). The linear model apparently works well for Cr(III) but only at the expense of violating the model assumptions. This motivates extending the travelling wave solution to a Sips sink model, which has a power law dependence on local concentration. Comparison with data provides excellent agreement in all cases and also indicates why the previous models fail. Following from the investigation of the linear sink model, we prove that previously accepted results frequently fail due to a violation of assumptions made in their derivation. Specifically we challenge the belief that widely used models such as Bohart–Adams, Yoon–Nelson, Bed Depth Service Time, etc can accurately predict breakthrough data. Their success instead may be attributed to: at times, having a similar shape to the breakthrough curve rather than being the correct solution; treating measurable quantities as fitting parameters and a willingness to accept that constant parameters vary. In contrast to these previous models, the travelling wave solution of the present paper, based on a Sips sink, provides analytical solutions consistent with the model assumptions for a wide range of experimental data.
+
+Results and conclusions:
+- Travelling-wave solutions give exact formulas for the concentration and the adsorbed fraction along the column.
+- A Langmuir sink fits toluene on activated carbon but not Cr(III) on zeolite. A Sips sink agrees with all the data examined.
+- Models such as Bohart-Adams, Yoon-Nelson and Bed Depth Service Time often succeed only because their curve has a similar shape, or because measurable quantities are treated as fitting parameters.
+
+---
+
+## CO₂ in indoor environments: From environmental and health risk to potential renewable carbon source
+
+Authors: L.R. López, Paolo Dessì, Alba Cabrera-Codony, Lucas Rocha-Melogno, B. Kraakman, Vincenzo Naddeo, Maria Dolors Balaguer, Sebastià Puig
+Reference: Science of the Total Environment 856, 159088 (2023)
+DOI: https://doi.org/10.1016/j.scitotenv.2022.159088
+Page: https://cabrera-codony.github.io/papers/lopez-2023-co2-indoor-environments-environmental.html
+PDF: https://cabrera-codony.github.io/pdf/lopez-2023-co2-indoor-environments-environmental.pdf
+Open copy: https://zenodo.org/records/25799259
+Research line: Gas treatment and CO₂ capture
+Keywords: CO₂ capture; Reviews
+
+Summary: A review of how CO₂ builds up indoors and affects health, and of how capturing it from indoor air could both improve air quality and supply renewable carbon for fuels and chemicals.
+
+Abstract: In the developed world, individuals spend most of their time indoors. Poor Indoor Air Quality (IAQ) has a wide range of effects on human health. The burden of disease associated with indoor air accounts for millions of premature deaths related to exposure to Indoor Air Pollutants (IAPs). Among them, CO₂ is the most common one, and is commonly used as a metric of IAQ. Indoor CO₂ concentrations can be significantly higher than outdoors due to human metabolism and activities. Even in presence of ventilation, controlling the CO₂ concentration below the Indoor Air Guideline Values (IAGVs) is a challenge, and many indoor environments including schools, offices and transportation exceed the recommended value of 1000 ppmv. This is often accompanied by high concentration of other pollutants, including bio-effluents such as viruses, and the importance of mitigating the transmission of airborne diseases has been highlighted by the COVID-19 pandemic. On the other hand, the relatively high CO₂ concentration of indoor environments presents a thermodynamic advantage for direct air capture (DAC) in comparison to atmospheric CO₂ concentration. This review aims to describe the issues associated with poor IAQ, and to demonstrate the potential of indoor CO₂ DAC to purify indoor air whilst generating a renewable carbon stream that can replace conventional carbon sources as a building block for chemical production, contributing to the circular economy.
+
+Results and conclusions:
+- Indoor CO₂ often exceeds the recommended 1000 ppm in schools, offices and transport, even with ventilation.
+- Its higher concentration indoors is a thermodynamic advantage for direct air capture, compared with outdoor air.
+- Capturing it could improve indoor air quality and provide a renewable carbon source for fuels and chemicals.
+
+---
+
+## The core microbiome is responsible for volatile silicon and organic compounds degradation during anoxic lab scale biotrickling filter performance
+
+Authors: Ellana Boada, Eric Santos-Clotas, Alba Cabrera-Codony, Maria J. Martín, Lluís Bañeras, Frederic Gich
+Reference: Science of the Total Environment 798, 149162 (2021)
+DOI: https://doi.org/10.1016/j.scitotenv.2021.149162
+Page: https://cabrera-codony.github.io/papers/boada-2021-core-microbiome-responsible-volatile.html
+PDF: https://cabrera-codony.github.io/pdf/boada-2021-core-microbiome-responsible-volatile.pdf
+Research line: Gas treatment and CO₂ capture
+Keywords: Biotechnologies; VOCs and siloxanes
+
+Summary: Follows the microbial community of a biotrickling filter treating siloxanes and VOCs. A stable core of 36 groups of bacteria, about 55% of all sequences, persisted when the packing material and operating conditions changed.
+
+Abstract: Volatile silicon compounds present in the biogas of anaerobic digesters can cause severe problems in the energy recovery systems, inducing costly damages. Herein, the microbial community of a lab-scale biotrickling filter (BTF) was studied while testing its biodegradation capacity on octamethylcyclotetrasiloxane (D4) and decamethylcyclopentasiloxane (D5), in the presence of toluene, limonene and hexane. The reactor performance was tested at different empty bed residence times (EBRT) and packing materials. Community structure was analysed by bar-coded amplicon sequencing of the 16S rRNA gene. Microbial diversity and richness were higher in the inoculum and progressively decreased during BTF operation (Simpson's diversity index changing from 0.98-0.90 and Richness from 900 to 200 OTUs). Minimum diversity was found when reactor was operated at relatively low EBRT (7.3 min) using a multicomponent feed. The core community was composed of 36 OTUs (accounting for 55% of total sequences). Packing material played a key role in the community structure. Betaproteobacteriales were dominant in the presence of lava rock and were partially substituted by Corynebacteriales and Rhizobiales when activated carbon was added to the BTF. Despite these changes, a stable and resilient core microbiome was selected defining a set of potentially degrading bacteria for siloxane bioremoval as a complementary alternative to non-regenerative adsorption onto activated carbon.
+
+Results and conclusions:
+- Microbial diversity and richness fell during operation, from about 900 to 200 taxonomic units.
+- A core community of 36 units accounted for 55% of all sequences and remained stable.
+- The packing material shaped the community: Betaproteobacteriales dominated on lava rock, and were partly replaced by Corynebacteriales and Rhizobiales when activated carbon was added.
+
+---
+
+## From biocollagenic waste to efficient biogas purification: Applying circular economy in the leather industry
+
+Authors: Alba Cabrera-Codony, Begoña Ruiz, R.R. Gil, Lucia Alexandra Popartan, Eric Santos-Clotas, Maria J. Martín, Enrique Fuente
+Reference: Environmental Technology & Innovation 21, 101229 (2021)
+DOI: https://doi.org/10.1016/j.eti.2020.101229
+Page: https://cabrera-codony.github.io/papers/cabrera-codony-2021-biocollagenic-waste-efficient-biogas.html
+Open copy: http://hdl.handle.net/10261/260441
+Research line: Gas treatment and CO₂ capture
+Keywords: Biochar and waste-derived adsorbents; Activated carbon; VOCs and siloxanes
+
+Summary: Waste from the vegetable tanning of leather was turned into activated carbons with surface areas of up to 1600 m²/g. They adsorbed up to 500 mg/g of siloxanes, more than commercial steam-activated carbons.
+
+Abstract: This work draws on the concept of circular economy (CE) to advance knowledge toward the obtention of low-cost and sustainable activated carbons from a biocollagenic waste from the leather industry, and using them in biogas upgrading for energy recovery. The research pursues a series of benefits across different industrial applications. The first is the production of sustainable carbon-based absorbents: using a CE approach, our experiments re-valorize solid wastes generated in the vegetable tanning from leather industry to obtain activated carbons for environmental applications. The second benefit is related to biogas energy recovery, which plays a key role in achieving the targets of the European Renewable Directive, since biogas is a renewable fuel which presents additional environmental value reducing the release of greenhouse gases in the atmosphere. Sustainable activated carbons were obtained from biocollagenic industrial waste by chemical activation (KOH, NaOH, K₂CO₃), with and without a previous pyrolysis step, at different activation temperature (750 °C and 900 °C) and different activating agent/precursor weight ratio. The microporous adsorbent materials obtained showed good chemical and textural properties, with BET specific surface area and total pore volume of up to 1600 m² g⁻¹ and 0.76 cm³ g⁻¹, respectively. These efficient and low cost activated carbons showed a siloxane adsorption capacity of up to 500 mg g⁻¹, higher than that of the commercial steam activated carbons supplied by adsorbent producers that reached values of up to 349 mg g⁻¹. The industrial biocollagenic waste if vegetal tanning successfully performed as precursor for sustainable low-cost activated carbons, and the materials obtained were proved to be efficient for gaseous pollutants abatement applications. Thus, this work resulted in an efficient valorization method that assists the reduction of coal extraction by obtaining eco-friendly activated carbons that can be beneficially used for biogas upgrading in waste-to-energy applications in a circular economy scenario.
+
+Results and conclusions:
+- Activated carbons were obtained from vegetable-tanning waste by chemical activation with KOH, NaOH or K₂CO₃, with and without previous pyrolysis.
+- The materials reached BET surface areas of up to 1600 m²/g and pore volumes of up to 0.76 cm³/g.
+- Their siloxane adsorption capacity, up to 500 mg/g, exceeded that of commercial steam-activated carbons (up to 349 mg/g).
+
+---
+
+## Coupling adsorption with biotechnologies for siloxane abatement from biogas
+
+Authors: Eric Santos-Clotas, Alba Cabrera-Codony, Maria J. Martín
+Reference: Renewable Energy 153, 314–323 (2020)
+DOI: https://doi.org/10.1016/j.renene.2020.02.026
+Page: https://cabrera-codony.github.io/papers/santos-clotas-2020-coupling-adsorption-biotechnologies-siloxane.html
+PDF: https://cabrera-codony.github.io/pdf/santos-clotas-2020-coupling-adsorption-biotechnologies-siloxane.pdf
+Open copy: https://zenodo.org/records/25799271
+Research line: Gas treatment and CO₂ capture
+Keywords: Activated carbon; Biotechnologies; VOCs and siloxanes
+
+Summary: Placing a biotrickling filter before the activated carbon removed VOCs such as limonene and extended the life of the carbon, giving lower annual costs than adsorption alone.
+
+Abstract: Biogas generated during anaerobic digestion in sewage plants contains a wide spectrum of trace impurities. Siloxanes are the most hazardous pollutants and its removal is mandatory for most energy applications. The most widely used technology is adsorption onto activated carbon (AC) despite the high operating costs. In this context, the use of biotechnologies to abate biogas pollutants could assist extending the lifetime of the AC filters. The present work evaluated at lab-scale the potentialities of implementing a biotrickling filter (BTF) before the adsorption technology. Moreover, the use of ACs with different characteristics and price was evaluated considering their selectivity towards siloxane over volatile organic compounds (VOCs). The pre-treatment of biogas in a BTF capable of eliminating VOCs like limonene increased significantly the adsorbent performance, reaching 690 m³ L⁻¹ of biogas treated per bed volume by a phosphoric-activated carbon, a six-fold increase in the performance of currently used materials in adsorption treatment. In terms of cost, a steam-activated coal-based with a major mesoporosity contribution implied the lowest operating costs reaching 2.3 € (1000 m³ treated)⁻¹. Coupling BTF with adsorption into this same AC resulted in lower annual costs than adsorption alone due to the frequent replacements required when biogas was not pre-polished.
+
+Results and conclusions:
+- Removing limonene in a biotrickling filter before adsorption extended the life of the activated carbon. A phosphoric-activated carbon then treated six times more biogas than the materials currently in use.
+- A mesoporous, steam-activated coal-based carbon gave the lowest operating cost, which fell from 5.1 to 2.3 € per 1000 m³ treated when the biogas was pre-treated.
+- Even counting the investment in the biotrickling filter, total annual costs were about half those of adsorption alone.
+
+---
+
+## Biogas purification through membrane bioreactors: Experimental study on siloxane separation and biodegradation
+
+Authors: Eric Santos-Clotas, Alba Cabrera-Codony, Joaquim Comas, Maria J. Martín
+Reference: Separation and Purification Technology 238, 116440 (2020)
+DOI: https://doi.org/10.1016/j.seppur.2019.116440
+Page: https://cabrera-codony.github.io/papers/santos-clotas-2020-biogas-purification-membrane-bioreactors.html
+PDF: https://cabrera-codony.github.io/pdf/santos-clotas-2020-biogas-purification-membrane-bioreactors.pdf
+Open copy: https://zenodo.org/records/25799269
+Research line: Gas treatment and CO₂ capture
+Keywords: Membranes; Biotechnologies; VOCs and siloxanes
+
+Summary: Siloxanes and other biogas impurities crossed a silicone membrane into a bioreactor, where toluene and limonene were degraded and up to 21% of the siloxanes were removed.
+
+Abstract: Sewage biogas valorization to different energy applications is hampered by the presence of volatile methyl siloxanes. Despite the high operating costs, adsorption onto activated carbon is the most implemented technology for siloxane removal from biogas. In order to purify biogas sustainably, the current work explores the diffusion of siloxanes (octamethylcyclotetrasiloxane and decamethylcyclopentasiloxane) together with other biogas impurities (limonene, toluene and hexane) through polydimethylsiloxane membranes. Abiotic tests revealed transport efficiencies above 75% towards a clean air stream for most compounds, although the transport of the most hydrophobic pollutants was challenged when water was circulated through the shell side of the membrane. Moreover, the performance of a hollow-fiber membrane bioreactor, inoculated with anerobic active sludge, was evaluated towards biogas purification in anoxic conditions. Toluene and limonene were successfully degraded, hexane’s removal efficiency was positively correlated with the residence time, and siloxanes removal was achieved up to 21%. CO₂ was detected in the outlet gas as the mineralization product as well as some byproducts from the degradation of limonene and siloxanes. The presence of 1% of O₂ in the gas, as a strategy to substitute the NO₃⁻, efficiently supported high removal for volatile organic compounds and moderate for siloxanes, which would ultimately reduce the operating costs of the technology.
+
+Results and conclusions:
+- Without bacteria, more than 75% of most compounds crossed the membrane. Water on the other side hindered the most hydrophobic ones (hexane, D4 and D5).
+- In the membrane bioreactor, toluene and limonene were completely removed at gas residence times above 31.5 s, and siloxane removal reached 21%.
+- More than 90% of the carbon removed was mineralised to CO₂.
+- Supplying 1% of O₂, a level common in biogas, sustained the performance and could replace nitrate.
+
+---
+
+## Potential use of Methylibium sp. as a biodegradation tool in organosilicon and volatile compounds removal for biogas upgrading
+
+Authors: Ellana Boada, Eric Santos-Clotas, Salvador Bertran, Alba Cabrera-Codony, Maria J. Martín, Lluís Bañeras, Frederic Gich
+Reference: Chemosphere 240, 124908 (2020)
+DOI: https://doi.org/10.1016/j.chemosphere.2019.124908
+Page: https://cabrera-codony.github.io/papers/boada-2020-potential-use-methylibium-sp.html
+PDF: https://cabrera-codony.github.io/pdf/boada-2020-potential-use-methylibium-sp.pdf
+Open copy: https://zenodo.org/records/25798583
+Research line: Gas treatment and CO₂ capture
+Keywords: Biotechnologies; VOCs and siloxanes
+
+Summary: Of 52 bacterial species isolated from siloxane-fed cultures, Methylibium sp. removed the most D4 (53%). In co-cultures, toluene and limonene were removed completely, and D5 was more biodegradable than D4.
+
+Abstract: Organosilicon compounds are the most undesirable compounds for the energy recovery of biogas. These compounds are still resistant to biodegradation when biotechnologies are considered for biogas purification. Herein we isolated 52 bacterial species from anaerobic batch enrichment cultures (BEC) saturated with D4 and from an anaerobic lab-scale biotrickling filter (BTF) fed with a gas flow containing D4 as unique carbon source. Among those Methylibium sp. and Pseudomonas aeruginosa showed the highest capacity to remove D4 (53.04% ± 0.03 and 24.42% ± 0.02, respectively). Contrarily, co-culture evaluation treatment for the biodegradation of siloxanes together with volatile organic compounds removed a lower concentration of D4 compared to toluene and limonene, which were completely removed. Remarkably, the siloxane D5 proved to be more biodegradable than D4. Substrates removal values achieved by Methylibium sp. suggested that this bacterial isolate could be used in biological removal technologies of siloxanes.
+
+Results and conclusions:
+- Methylibium sp. removed 53% of the D4 as its sole carbon source under anaerobic conditions, about twice as much as Pseudomonas aeruginosa (24%).
+- In co-culture, toluene and limonene were removed almost completely, and D5 was more biodegradable than D4.
+- Nitrate hampered the growth of Methylibium.
+- The aim is to combine biological removal with adsorption, to reduce the amount of activated carbon needed.
+
+---
+
+## Efficient removal of siloxanes and volatile organic compounds from sewage biogas by an anoxic biotrickling filter supplemented with activated carbon
+
+Authors: Eric Santos-Clotas, Alba Cabrera-Codony, Ellana Boada, Frederic Gich, Raúl Muñoz, Maria J. Martín
+Reference: Bioresource Technology 294, 122136 (2019)
+DOI: https://doi.org/10.1016/j.biortech.2019.122136
+Page: https://cabrera-codony.github.io/papers/santos-clotas-2019-efficient-removal-siloxanes-volatile.html
+PDF: https://cabrera-codony.github.io/pdf/santos-clotas-2019-efficient-removal-siloxanes-volatile.pdf
+Open copy: https://zenodo.org/records/25799263
+Research line: Gas treatment and CO₂ capture
+Keywords: Biotechnologies; VOCs and siloxanes; Activated carbon
+
+Summary: An anoxic biotrickling filter removed toluene and limonene completely, but less than 40% of the siloxanes. Adding 20% activated carbon to the packing raised the removal of hexane and D5 to 43 and 45% at the shortest residence time.
+
+Abstract: The removal of siloxanes (D4 and D5) and volatile organic contaminants (hexane, toluene and limonene) typically found in sewage biogas was investigated in a lab-scale biotrickling filter (BTF) packed with lava rock under anoxic conditions. Complete removal efficiencies for toluene and limonene were recorded at all empty bed residence time (EBRT) tested. The influence of EBRT was remarkable on the abatement of D5, whose removal decreased from 37% at 14.5 min to 16% at 4 min, while the removal of D4 and hexane remained below 16%. The packing material was supplemented with 20% of activated carbon aiming at increasing the mass transfer of the most hydrophobic pollutants. This strategy supported high removal efficiencies of 43 and 45% for hexane and D5 at the lowest EBRT. CO₂ and silica were identified as mineralization products along with the presence of metabolites in the trickling solution such as dimethylsilanediol, 2-carene and α-terpinene.
+
+Results and conclusions:
+- Toluene and limonene were completely removed at every residence time tested.
+- On lava rock alone, D5 removal fell from 37% to 16% as the residence time shortened, and D4 and hexane stayed below 16%.
+- With 20% activated carbon in the packing, removal of hexane and D5 reached 43% and 45% at the shortest residence time, which allows smaller and cheaper filters.
+- The filter was robust to changes in residence time and to interruptions of the trickling solution.
+
+---
+
+## Environmental Decision Support System for Biogas Upgrading to Feasible Fuel
+
+Authors: Eric Santos-Clotas, Alba Cabrera-Codony, Alba Castillo, Maria J. Martín, Manel Poch, Hèctor Monclús
+Reference: Energies 12(8), 1546 (2019)
+DOI: https://doi.org/10.3390/en12081546
+Page: https://cabrera-codony.github.io/papers/santos-clotas-2019-environmental-decision-support-system.html
+PDF: https://cabrera-codony.github.io/pdf/santos-clotas-2019-environmental-decision-support-system.pdf
+Research line: Gas treatment and CO₂ capture
+Keywords: Digitalisation and decision support; VOCs and siloxanes
+
+Summary: A decision support system that ranks technologies for removing siloxanes, hydrogen sulphide and CO₂ from biogas by environmental, economic, social and technical criteria. In a sewage plant case study, adsorption on activated carbon ranked first.
+
+Abstract: Biogas production is a growing market and the existing conversion technologies require different biogas quality and characteristics. In pursuance of assisting decision-makers in biogas upgrading an environmental decision support system (EDSS) was developed. Since the field is rapidly progressing, this tool is easily updatable with new data from technical and scientific literature through the knowledge acquisition level. By a thorough technology review, the diagnosis level evaluates a wide spectrum of technologies for eliminating siloxanes, H₂S, and CO₂ from biogas, which are scored in a supervision level based upon environmental, economic, social and technical criteria. The sensitivity of the user towards those criteria is regarded by the EDSS giving a response based on its preferences. The EDSS was validated with data from a case-study for removing siloxanes from biogas in a sewage plant. The tool described the flow diagram of treatment alternatives and estimated the performance and effluent quality, which matched the treatment currently given in the facility. Adsorption onto activated carbon was the best-ranked technology due to its great efficiency and maturity as a commercial technology. On the other hand, biological technologies obtained high scores when economic and environmental criteria were preferred. The sensitivity analysis proved to be effective allowing the identification of the challenges and opportunities for the technologies considered.
+
+Results and conclusions:
+- The tool reviews technologies for removing siloxanes, H₂S and CO₂ and scores them on environmental, economic, social and technical criteria, weighted by the user.
+- In a case study at a sewage plant, its proposal matched the treatment in place. Adsorption on activated carbon ranked first for its efficiency and maturity.
+- Biological technologies scored highest when economic and environmental criteria were given priority.
+
+---
+
+## Sewage biogas efficient purification by means of lignocellulosic waste-based activated carbons
+
+Authors: Eric Santos-Clotas, Alba Cabrera-Codony, Begoña Ruiz, Enrique Fuente, Maria J. Martín
+Reference: Bioresource Technology 275, 207–215 (2019)
+DOI: https://doi.org/10.1016/j.biortech.2018.12.060
+Page: https://cabrera-codony.github.io/papers/santos-clotas-2019-sewage-biogas-efficient-purification.html
+PDF: https://cabrera-codony.github.io/pdf/santos-clotas-2019-sewage-biogas-efficient-purification.pdf
+Open copy: https://zenodo.org/records/25799265
+Research line: Gas treatment and CO₂ capture
+Keywords: Biochar and waste-derived adsorbents; Activated carbon; VOCs and siloxanes
+
+Summary: Activated carbons made from residues of the food and wood industries removed siloxanes and VOCs from biogas more efficiently than commercial carbons in most of the conditions tested.
+
+Abstract: The present paper evaluates the efficiency of sustainable activated carbons obtained from the valorization of lignocellulosic waste in removing siloxanes and volatile organic compounds for the purification of anaerobic digester biogas. Pyrolized and non-pyrolized lignocellulosic residues generated in food and wood industries were used as precursor materials to obtain experimental adsorbents by a chemical activation process using several activating agents. The highest porosity was obtained by non-pyrolized residue activated by K₂CO₃ at 900 ºC. The performance of the experimental materials was compared with that of commercial activated carbons in gas adsorption tests of siloxanes (octamethylcyclotetrasiloxane and hexamethyldisiloxane) and volatile organic compounds (toluene and limonene). The waste-based activated carbons developed in this work proved to be more efficient for the removal of both siloxanes and VOCs than the commercial samples in most of the conditions tested. Adsorption capacities correlated with porosity, while the more relevant pore size depends on the adsorbate.
+
+Results and conclusions:
+- The highest porosity came from non-pyrolysed residue activated with K₂CO₃ at 900 °C.
+- The waste-based carbons outperformed commercial ones for hexamethyldisiloxane and toluene (up to 438 and 417 mg/g) and matched the best commercial carbons for limonene and D4.
+- Adsorption capacity correlated with porosity, and the relevant pore size depended on the compound.
+
+---
+
+## Influencing factors on the removal of pharmaceuticals from water with micro-grain activated carbon
+
+Authors: Thiago Caique Alves, Alba Cabrera-Codony, Damià Barceló, Sara Rodriguez-Mozaz, Adilson Pinheiro, Rafael Gonzalez-Olmos
+Reference: Water Research 144, 402–412 (2018)
+DOI: https://doi.org/10.1016/j.watres.2018.07.037
+Page: https://cabrera-codony.github.io/papers/alves-2018-influencing-factors-removal-pharmaceuticals.html
+PDF: https://cabrera-codony.github.io/pdf/alves-2018-influencing-factors-removal-pharmaceuticals.pdf
+Open copy: https://zenodo.org/records/25799261
+Research line: Drinking water and water reuse
+Keywords: Activated carbon; Micropollutants
+
+Summary: Six micro-grain activated carbons were tested against 23 pharmaceuticals in treated wastewater. Carbon surface chemistry and background organic matter governed removal, and UV absorbance at 254 nm proved a good indicator of performance.
+
+Abstract: The removal efficiency of 6 micro-grain AC (µGAC) was examined for 23 selected pharmaceutical compounds, usually found at trace level in municipal wastewater treatment plant (WWTP) effluents. Two different sets of experiments were carried out using distilled water and a real WWTP secondary effluent in order to understand the adsorption mechanisms of pharmaceuticals, including the role of the presence of background organic matter. Physical and chemical properties of µGACs and target pollutants were checked for their potential to predict the pharmaceutical removal. Textural properties of µGACs, and especially the mesopore volume, seemed to play the most important role during the adsorption without background organic matter whereas the chemistry of the µGACs, such as the presence of surface oxygen groups and the point of zero charge, could have more influence in the experiments with WWTP effluent water. Positively charged molecules are better adsorbed due to the influence of the background organic matter and the presence of oxygenated groups in the surface of the µGACs. The UV254 removal correlated well with the pharmaceutical removal and it is confirmed as an indicator to control the performance of pharmaceuticals adsorption with µGACs in tertiary treatment.
+
+Results and conclusions:
+- In clean water, the textural properties of the carbons, especially the mesopore volume, governed adsorption.
+- In real secondary effluent, carbon chemistry mattered more: surface oxygen groups and the point of zero charge.
+- Positively charged pharmaceuticals were better adsorbed in effluent.
+- UV254 removal tracked pharmaceutical removal and can be used to control the carbon dose in tertiary treatment.
+
+---
+
+## Competitive siloxane adsorption in multicomponent gas streams for biogas upgrading
+
+Authors: Alba Cabrera-Codony, Eric Santos-Clotas, Conchi O. Ania, Maria J. Martín
+Reference: Chemical Engineering Journal 344, 565–573 (2018)
+DOI: https://doi.org/10.1016/j.cej.2018.03.131
+Page: https://cabrera-codony.github.io/papers/cabrera-codony-2018-competitive-siloxane-adsorption-multicomponent.html
+PDF: https://cabrera-codony.github.io/pdf/cabrera-codony-2018-competitive-siloxane-adsorption-multicomponent.pdf
+Open copy: https://zenodo.org/records/25795720
+Research line: Gas treatment and CO₂ capture
+Keywords: Activated carbon; VOCs and siloxanes; Competitive adsorption
+
+Summary: Compares ten activated carbons when siloxanes and VOCs compete for the same sites. Chemically activated carbons had the highest capacity and selectivity for siloxanes, so they treat more biogas before they need replacing.
+
+Abstract: Biogas, produced in anaerobic digesters, is used as a renewable fuel after undergoing several upgrading processes. Adsorption onto activated carbon is the most widely used technology to remove harmful volatile compounds, such as siloxanes. However, the competition for the adsorptive sites with other biogas impurities reduces the performance of the adsorbents increasing the operative costs. This work studies the competitive adsorption of volatile organic compounds and siloxanes into activated carbons of different sources and activation processes. Ten selected materials were exhaustively characterized in terms of textural and chemical properties. Dynamic competitive adsorption tests displayed different equilibrium uptakes for each target compound depending on the properties of each carbon type. Chemically activated carbons demonstrated a higher adsorption capacity and higher selectivity for bulky siloxanes, being the most suitable adsorbents for biogas upgrading. The performance of the adsorbents was also investigated in the presence of moisture, which enable siloxane hydrolysis reactions in the carbon surface, leading to the formation of α-ω-silanediols, especially on phosphoric acid-activated carbons. The technical implications of this work are discussed in terms of biogas volume treated per volume of adsorbent at the first siloxane breakthrough. Phosphoric acid activated carbons are capable of treating higher number of bed volumes, reducing the costs associated to the adsorbent replacement.
+
+Results and conclusions:
+- Carbons with narrow micropores favoured toluene and limonene; wider micropores and mesopores gave access to the bulky siloxanes D4 and D5.
+- Phosphoric acid-activated carbons had the largest pore volumes and the highest siloxane uptake.
+- Moisture increased siloxane uptake on some carbons, through hydrolysis to silanediols.
+- These carbons treat more bed volumes before breakthrough, which offsets their higher price.
+
+---
+
+## Zeolites as recyclable adsorbents/catalysts for biogas upgrading: Removal of octamethylcyclotetrasiloxane
+
+Authors: Alba Cabrera-Codony, Anett Georgi, Rafael Gonzalez-Olmos, Héctor Valdés, Maria J. Martín
+Reference: Chemical Engineering Journal 307, 820–827 (2017)
+DOI: https://doi.org/10.1016/j.cej.2016.09.017
+Page: https://cabrera-codony.github.io/papers/cabrera-codony-2017-zeolites-recyclable-adsorbents-catalysts.html
+PDF: https://cabrera-codony.github.io/pdf/cabrera-codony-2017-zeolites-recyclable-adsorbents-catalysts.pdf
+Open copy: https://zenodo.org/records/25795550
+Research line: Gas treatment and CO₂ capture
+Keywords: Advanced oxidation (AOP); VOCs and siloxanes
+
+Summary: Zeolites with acid sites opened the ring of the siloxane D4 and adsorbed the products. After regeneration by ozone or Fenton-like oxidation, an iron-exchanged zeolite recovered up to 80% of its capacity for at least three cycles.
+
+Abstract: Natural and synthetic zeolites with different properties (porous structure, SiO₂/Al₂O₃ ratio, acidity and Fe-loading) were evaluated as adsorbents/catalysts for octamethylcyclotetrasiloxane (D4) removal in dynamic adsorption tests. BEA type zeolites, with high content of Lewis and Brønsted sites, promoted the catalytic D4 ring-opening leading on the formation of smaller α-ω-silanediols, which are narrower molecules able to diffuse into the channel system. Wet oxidation processes were used for the regeneration of a spent BEA zeolite, including ozonation and Fenton-like treatment. Both treatments were optimized to recover almost completely the D4 uptake of the iron-exchanged Fe-BEA in the first use. Thus, its feasibility to be reused was evaluated in successive adsorption/oxidation cycles, recovering up to 80% in at least three subsequent steps. However, in further cycles the accumulation of D4 and/or by-products led to a successive decline in the catalytic activity of the zeolites, hampering not only the capacity to transform D4 into lineal silanediols, thus reducing the adsorption capacity, but also the catalytic activity towards promoting Fenton-like reactions during regeneration.
+
+Results and conclusions:
+- BEA zeolites, rich in Brønsted and Lewis acid sites, were the most active in opening the D4 ring to form α,ω-silanediols, which are narrow enough to diffuse into the channels.
+- Fenton-like treatment or 10 minutes of ozonation regenerated the iron-exchanged zeolite almost completely in the first cycle.
+- Over successive cycles, accumulated by-products reduced the catalytic activity, and with it both adsorption and regeneration.
+
+---
+
+## Regeneration of siloxane-exhausted activated carbon by advanced oxidation processes
+
+Authors: Alba Cabrera-Codony, Rafael Gonzalez-Olmos, Maria J. Martín
+Reference: Journal of Hazardous Materials 285, 501–508 (2015)
+DOI: https://doi.org/10.1016/j.jhazmat.2014.11.053
+Page: https://cabrera-codony.github.io/papers/cabrera-codony-2015-regeneration-siloxane-exhausted-activated.html
+PDF: https://cabrera-codony.github.io/pdf/cabrera-codony-2015-regeneration-siloxane-exhausted-activated.pdf
+Open copy: https://zenodo.org/records/25795241
+Research line: Gas treatment and CO₂ capture
+Keywords: Activated carbon; Advanced oxidation (AOP); VOCs and siloxanes
+
+Summary: Activated carbon exhausted with siloxane was regenerated by oxidation. Ozone or hydrogen peroxide recovered 40 to 45% of the adsorption capacity, and up to 92% when the carbon was amended with iron.
+
+Abstract: In the context of the biogas upgrading, siloxane exhausted activated carbons need to be regenerated in order to avoid them becoming a residue. In this work, two commercial activate carbons which were proved to be efficient in the removal of octamethylcyclotetrasiloxane (D4) from biogas, have been regenerated through advanced oxidation processes using both O₃ and H₂O₂. After the treatment with O₃, the activated carbon recovered up to 40% of the original adsorption capacity while by the oxidation with H₂O₂ the regeneration efficiency achieved was up to 45%. In order to enhance the H₂O₂ oxidation, activated carbon was amended with iron. In this case, the regeneration efficiency increased up to 92%.
+
+Results and conclusions:
+- Ozone recovered 31 to 40% of the D4 adsorption capacity and H₂O₂ 40 to 45%, whatever the properties of the carbon.
+- With iron deposited on the carbon, regeneration with H₂O₂ reached 92%.
+- The carbon was used four times; efficiency declined over the cycles because of iron leaching and the accumulation of unreacted D4.
+
+---
+
+## Biogas Upgrading: Optimal Activated Carbon Properties for Siloxane Removal
+
+Authors: Alba Cabrera-Codony, Miguel A. Montes-Morán, Manuel Sánchez-Polo, Maria J. Martín, Rafael Gonzalez-Olmos
+Reference: Environmental Science & Technology 48(12), 7187–7195 (2014)
+DOI: https://doi.org/10.1021/es501274a
+Page: https://cabrera-codony.github.io/papers/cabrera-codony-2014-biogas-upgrading-optimal-activated.html
+Research line: Gas treatment and CO₂ capture
+Keywords: Activated carbon; VOCs and siloxanes
+
+Summary: Twelve commercial activated carbons were tested for the removal of the siloxane D4. Capacity depended mainly on pore development, and a wood-based, chemically activated carbon performed best, adsorbing up to 1732 mg/g.
+
+Abstract: A total of 12 commercial activated carbons (ACs) have been tested for the removal of octamethylcyclotetrasiloxane (D4) in dynamic adsorption experiments using different carrier gases and D4 concentrations. Characterization of the ACs included several physical and chemical techniques. The D4 adsorption capacities were strongly related with the textural development of the ACs. Results showed that the optimum adsorbent for D4 is a wood-based chemically activated carbon, which rendered an adsorption capacity of 1732 ± 93 mg g⁻¹ using 1000 ppm (v/v) of D4 with dry N₂ as the carrier gas. When the concentration of D4 was lowered to typical values found in biogas, the adsorption capacity was halved. The presence of major biogas compounds (i.e., CH₄ and CO₂) and humidity further reduced the D4 adsorption capacity. The polymerization of D4 over the surface of all ACs was found to be relevant after prolonged contact times. The extent of this phenomenon, which may negatively affect the thermal regeneration of the AC, correlated reasonably well with the presence of phenolic and carboxylic groups on the carbon surfaces.
+
+Results and conclusions:
+- D4 adsorption capacity was strongly related to the textural development of the carbons.
+- The best adsorbent, a wood-based chemically activated carbon, reached 1732 ± 93 mg/g at 1000 ppm of D4 in dry nitrogen.
+- At concentrations typical of biogas the capacity was halved, and CH₄, CO₂ and humidity reduced it further.
+- D4 polymerised on the carbon surface after long contact times, in line with the presence of phenolic and carboxylic groups; this may hinder thermal regeneration.
