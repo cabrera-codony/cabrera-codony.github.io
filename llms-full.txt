@@ -870,6 +870,7 @@ Reference: Environmental Science & Technology 48(12), 7187–7195 (2014)
 DOI: https://doi.org/10.1021/es501274a
 Page: https://cabrera-codony.github.io/papers/cabrera-codony-2014-biogas-upgrading-optimal-activated.html
 PDF: https://cabrera-codony.github.io/pdf/cabrera-codony-2014-biogas-upgrading-optimal-activated.pdf
+Open copy: https://zenodo.org/records/25843831
 Research line: Gas treatment and CO₂ capture
 Keywords: Activated carbon; VOCs and siloxanes
 
