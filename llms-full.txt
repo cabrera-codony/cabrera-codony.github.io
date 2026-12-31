@@ -515,6 +515,7 @@ Authors: Abel Valverde, Alba Cabrera-Codony, Marc Calvo-Schwarzwalder, Timothy G
 Reference: International Journal of Heat and Mass Transfer 218, 124724 (2024)
 DOI: https://doi.org/10.1016/j.ijheatmasstransfer.2023.124724
 Page: https://cabrera-codony.github.io/papers/valverde-2024-investigating-impact-adsorbent-particle.html
+PDF: https://cabrera-codony.github.io/pdf/valverde-2024-investigating-impact-adsorbent-particle.pdf
 Open copy: https://recercat.cat/bitstream/2072/537450/1/InvestigatingImpact.pdf
 Research line: Process modelling
 Keywords: Adsorption column models
